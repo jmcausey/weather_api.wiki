@@ -2,7 +2,7 @@
 
 ## Caribbean Islands
 
-Last successful collection: **2026-12-20T04:22:25.830494+00:00** (UTC)
+Last successful collection: **2026-12-20T04:27:55.494319+00:00** (UTC)
 
 Population-ranked locations: **30**
 
@@ -13,11 +13,11 @@ Population-ranked locations: **30**
 | 1 | Santo Domingo, Nacional | overcast clouds | 75.2 | 76.46 | 1.99 | W |
 | 2 | Havana, Havana | few clouds | 72.03 | 72.14 | 11.5 | N |
 | 3 | Port-au-Prince, Ouest | overcast clouds | 84.29 | 88.59 | 5.12 | SE |
-| 4 | Santiago de los Caballeros, Santiago Province | scattered clouds | 69.24 | 70.52 | 3 | N |
-| 5 | Kingston, Kingston | overcast clouds | 76.46 | 77.99 | 4.61 | W |
-| 6 | Santo Domingo Oeste, Santo Domingo Province | overcast clouds | 74.41 | 75.63 | 3 | WNW |
+| 4 | Santiago de los Caballeros, Santiago Province | scattered clouds | 68.94 | 70.18 | 3 | N |
+| 5 | Kingston, Kingston | overcast clouds | 76.53 | 78.03 | 4.61 | W |
+| 6 | Santo Domingo Oeste, Santo Domingo Province | overcast clouds | 77.85 | 79.14 | 3 | WNW |
 | 7 | Santo Domingo Este, Santo Domingo Province | scattered clouds | 74.77 | 75.99 | 6.91 | S |
-| 8 | New Kingston, Saint Andrew Parish | overcast clouds | 75.92 | 77.4 | 4.61 | W |
+| 8 | New Kingston, Saint Andrew Parish | overcast clouds | 76.01 | 77.45 | 4.61 | W |
 | 9 | Santiago de Cuba, Santiago de Cuba Province | scattered clouds | 75.49 | 76.87 | 6.91 | NNW |
 | 10 | Carrefour, Ouest | overcast clouds | 82.31 | 87.03 | 5.28 | SSE |
 | 11 | San Juan, San Juan | broken clouds | 76.46 | 77.81 | 1.01 | WSW |
@@ -39,5 +39,5 @@ Population-ranked locations: **30**
 | 27 | La Romana, La Romana | overcast clouds | 73.65 | 75.13 | 5.01 | S |
 | 28 | Mantilla, Havana | few clouds | 71.46 | 71.49 | 11.5 | N |
 | 29 | Las Tunas, Las Tunas Province | few clouds | 72.39 | 73.51 | 8.14 | NNW |
-| 30 | Bayamón, Bayamón | broken clouds | 75.83 | 77.16 | 1.01 | WSW |
+| 30 | Bayamón, Bayamón | broken clouds | 75.83 | 77.16 | 1.01 | W |
 
