@@ -15,200 +15,200 @@ No active tropical cyclones are listed in the current NHC feed.
 
 ## Texas Top Twenty
 
-Last successful collection: **2026-12-20T04:01:05.473792+00:00** (UTC)
+Last successful collection: **2026-12-20T04:12:00.136342+00:00** (UTC)
 
 Population-ranked locations: **20**
 
 ![Current temperatures](https://raw.githubusercontent.com/jmcausey/weather_api/main/docs/charts/texas-temperature.png)
 
-| Rank | Place | Population | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) |
-|---:|---|---:|---|---:|---:|---:|
-| 1 | Houston, Texas | 2,314,157 | clear sky | 53.31 | 52.2 | 9.22 |
-| 2 | San Antonio, Texas | 1,526,656 | broken clouds | 55.33 | 53.19 | 8.05 |
-| 3 | Dallas, Texas | 1,326,087 | clear sky | 49.53 | 46.17 | 8.05 |
-| 4 | Fort Worth, Texas | 1,008,106 | haze | 48.4 | 44.8 | 8.05 |
-| 5 | Austin, Texas | 974,447 | clear sky | 53.94 | 52.18 | 6.91 |
-| 6 | El Paso, Texas | 678,815 | clear sky | 52.32 | 48.58 | 8.99 |
-| 7 | Arlington, Texas | 388,125 | clear sky | 49.64 | 47.79 | 5.01 |
-| 8 | Corpus Christi, Texas | 316,239 | overcast clouds | 59.67 | 59.32 | 6.91 |
-| 9 | Plano, Texas | 283,558 | clear sky | 48 | 43.21 | 11.01 |
-| 10 | Laredo, Texas | 256,153 | broken clouds | 53.89 | 52.07 | 4.61 |
-| 11 | Lubbock, Texas | 249,042 | clear sky | 46.29 | 42.98 | 6.51 |
-| 12 | Garland, Texas | 236,897 | clear sky | 48.4 | 47.46 | 3.44 |
-| 13 | Irving, Texas | 236,607 | clear sky | 49.95 | 46.24 | 9.22 |
-| 14 | Cypress, Texas | 200,839 | clear sky | 51.96 | 50.81 | 6.91 |
-| 15 | Amarillo, Texas | 198,645 | clear sky | 43.59 | 37.96 | 10.36 |
-| 16 | Grand Prairie, Texas | 187,809 | clear sky | 49.84 | 46.11 | 9.22 |
-| 17 | Brownsville, Texas | 186,738 | overcast clouds | 62.38 | 62.22 | 4.61 |
-| 18 | McKinney, Texas | 162,898 | clear sky | 46.65 | 44.55 | 4.61 |
-| 19 | Frisco, Texas | 154,407 | clear sky | 47.79 | 45.61 | 5.01 |
-| 20 | Pasadena, Texas | 153,784 | clear sky | 53.02 | 51.98 | 9.22 |
+| Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
+|---:|---|---|---:|---:|---:|---|
+| 1 | Houston, Texas | clear sky | 53.46 | 52.36 | 11.5 | SE |
+| 2 | San Antonio, Texas | scattered clouds | 54.88 | 52.79 | 5.75 | S |
+| 3 | Dallas, Texas | clear sky | 49.01 | 46.04 | 6.91 | S |
+| 4 | Fort Worth, Texas | haze | 48.67 | 44.26 | 10.36 | S |
+| 5 | Austin, Texas | clear sky | 54.01 | 52.36 | 8.05 | S |
+| 6 | El Paso, Texas | clear sky | 51.46 | 47.66 | 10 | WNW |
+| 7 | Arlington, Texas | clear sky | 49.71 | 47.34 | 5.99 | SE |
+| 8 | Corpus Christi, Texas | light rain | 60.12 | 59.77 | 6.91 | NNE |
+| 9 | Plano, Texas | clear sky | 47.62 | 42.75 | 11.01 | S |
+| 10 | Laredo, Texas | few clouds | 53.89 | 51.89 | 3.44 | N |
+| 11 | Lubbock, Texas | clear sky | 46.33 | 42.28 | 8.05 | S |
+| 12 | Garland, Texas | clear sky | 47.82 | 45.21 | 5.75 | S |
+| 13 | Irving, Texas | clear sky | 49.51 | 46.65 | 6.91 | S |
+| 14 | Cypress, Texas | overcast clouds | 51.84 | 50.67 | 3 | SE |
+| 15 | Amarillo, Texas | clear sky | 42.58 | 37.17 | 9.22 | S |
+| 16 | Grand Prairie, Texas | clear sky | 49.44 | 46.56 | 6.91 | S |
+| 17 | Brownsville, Texas | overcast clouds | 62.38 | 62.22 | 4.61 | N |
+| 18 | McKinney, Texas | clear sky | 47.05 | 46.35 | 3 | S |
+| 19 | Frisco, Texas | clear sky | 47.98 | 45.84 | 5.01 | NNE |
+| 20 | Pasadena, Texas | broken clouds | 53.13 | 52.09 | 11.5 | SE |
 
 
 ## West Coast
 
-Last successful collection: **2026-12-20T04:01:05.473792+00:00** (UTC)
+Last successful collection: **2026-12-20T04:12:00.136342+00:00** (UTC)
 
 Population-ranked locations: **30**
 
 ![Current temperatures](https://raw.githubusercontent.com/jmcausey/weather_api/main/docs/charts/west_coast-temperature.png)
 
-| Rank | Place | Population | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) |
-|---:|---|---:|---|---:|---:|---:|
-| 1 | Los Angeles, California | 3,820,914 | clear sky | 63.45 | 62.22 | 4.61 |
-| 2 | San Diego, California | 1,404,452 | clear sky | 62.2 | 62.31 | 3.44 |
-| 3 | San Jose, California | 997,368 | haze | 51.96 | 50.52 | 1.01 |
-| 4 | San Francisco, California | 827,526 | broken clouds | 55.38 | 53.96 | 4 |
-| 5 | Seattle, Washington | 780,995 | overcast clouds | 40.37 | 36.37 | 5.75 |
-| 6 | Portland, Oregon | 652,503 | moderate rain | 40.12 | 36.07 | 5.75 |
-| 7 | Fresno, California | 542,107 | fog | 42.71 | 39.15 | 5.75 |
-| 8 | Sacramento, California | 524,943 | mist | 48.54 | 46.08 | 5.75 |
-| 9 | Long Beach, California | 474,140 | clear sky | 62.69 | 62.47 | 1.01 |
-| 10 | Oakland, California | 419,267 | scattered clouds | 54.52 | 53.24 | 1.01 |
-| 11 | Bakersfield, California | 373,640 | mist | 44.85 | 44.85 | 0 |
-| 12 | Anaheim, California | 350,742 | clear sky | 62.26 | 61.2 | 1.99 |
-| 13 | Riverside, California | 317,261 | clear sky | 60.21 | 58.37 | 3.44 |
-| 14 | Santa Ana, California | 310,227 | few clouds | 62.38 | 61.2 | 0 |
-| 15 | Stockton, California | 305,658 | mist | 47.91 | 46.9 | 3.44 |
-| 16 | Anchorage, Alaska | 289,600 | light snow | 19.26 | 8.46 | 9.22 |
-| 17 | Chula Vista, California | 265,757 | clear sky | 61.9 | 61.92 | 5.75 |
-| 18 | Irvine, California | 256,927 | clear sky | 62.11 | 60.89 | 3.44 |
-| 19 | Tri-Cities, Washington | 244,036 | light rain | 42.46 | 39.34 | 5.01 |
-| 20 | Fremont, California | 232,206 | haze | 52.12 | 50.76 | 1.01 |
-| 21 | Spokane, Washington | 229,447 | clear sky | 34.65 | 27.39 | 9.22 |
-| 22 | Tacoma, Washington | 222,906 | broken clouds | 39.56 | 35.4 | 5.75 |
-| 23 | San Bernardino, California | 216,108 | clear sky | 60.26 | 58.05 | 3.44 |
-| 24 | Fontana, California | 212,704 | clear sky | 60.22 | 58.21 | 1.01 |
-| 25 | Modesto, California | 211,266 | mist | 46.13 | 46.13 | 0 |
-| 26 | Oxnard, California | 207,254 | clear sky | 59.23 | 58.89 | 5.75 |
-| 27 | Moreno Valley, California | 204,198 | clear sky | 58.59 | 56.3 | 3.44 |
-| 28 | Huntington Beach, California | 201,899 | clear sky | 62.31 | 61.39 | 3.44 |
-| 29 | Glendale, California | 201,020 | clear sky | 63 | 61.3 | 0.65 |
-| 30 | Vancouver, Washington | 196,442 | moderate rain | 39.69 | 35.55 | 5.75 |
+| Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
+|---:|---|---|---:|---:|---:|---|
+| 1 | Los Angeles, California | clear sky | 63.01 | 61.74 | 3.44 | NNW |
+| 2 | San Diego, California | mist | 61.81 | 61.92 | 3.44 | ESE |
+| 3 | San Jose, California | haze | 51.62 | 50.14 | 1.01 | SSW |
+| 4 | San Francisco, California | scattered clouds | 55.17 | 53.73 | 4.61 | SSE |
+| 5 | Seattle, Washington | overcast clouds | 40.37 | 36.9 | 5.01 | SE |
+| 6 | Portland, Oregon | moderate rain | 40.01 | 36.81 | 4.61 | SE |
+| 7 | Fresno, California | fog | 42.71 | 39.96 | 4.61 | SSE |
+| 8 | Sacramento, California | mist | 48.56 | 46.09 | 5.75 | SSW |
+| 9 | Long Beach, California | clear sky | 62.35 | 61.99 | 0 | Calm |
+| 10 | Oakland, California | broken clouds | 54.19 | 52.84 | 1.99 | ESE |
+| 11 | Bakersfield, California | mist | 44.87 | 42.48 | 4.61 | NE |
+| 12 | Anaheim, California | clear sky | 61.68 | 60.51 | 3.44 | ESE |
+| 13 | Riverside, California | clear sky | 60.01 | 58.21 | 3.44 | ESE |
+| 14 | Santa Ana, California | clear sky | 62.19 | 60.93 | 3.44 | ESE |
+| 15 | Stockton, California | mist | 46.47 | 45.27 | 3.44 | E |
+| 16 | Anchorage, Alaska | light snow | 19.15 | 6.89 | 11.5 | N |
+| 17 | Chula Vista, California | mist | 61.54 | 61.57 | 4.61 | ENE |
+| 18 | Irvine, California | clear sky | 62.26 | 60.85 | 5.01 | SE |
+| 19 | Tri-Cities, Washington | light rain | 42.51 | 38.21 | 6.91 | S |
+| 20 | Fremont, California | clear sky | 51.96 | 50.67 | 1.01 | NNE |
+| 21 | Spokane, Washington | clear sky | 34.66 | 27.43 | 9.22 | SW |
+| 22 | Tacoma, Washington | few clouds | 40.5 | 35.78 | 6.91 | SSW |
+| 23 | San Bernardino, California | clear sky | 60.66 | 58.5 | 3 | NNE |
+| 24 | Fontana, California | clear sky | 60.35 | 58.3 | 1.01 | N |
+| 25 | Modesto, California | overcast clouds | 49.01 | 46.38 | 6.2 | SE |
+| 26 | Oxnard, California | clear sky | 59.4 | 59.04 | 3.44 | E |
+| 27 | Moreno Valley, California | clear sky | 57.6 | 55.31 | 3.44 | ESE |
+| 28 | Huntington Beach, California | clear sky | 62.49 | 61.27 | 3.44 | ESE |
+| 29 | Glendale, California | clear sky | 62.71 | 60.98 | 0 | Calm |
+| 30 | Vancouver, Washington | moderate rain | 39.56 | 36.27 | 4.61 | SE |
 
 
 ## East Coast & Gulf Coast
 
-Last successful collection: **2026-12-20T04:01:05.473792+00:00** (UTC)
+Last successful collection: **2026-12-20T04:12:00.136342+00:00** (UTC)
 
 Population-ranked locations: **40**
 
 ![Current temperatures](https://raw.githubusercontent.com/jmcausey/weather_api/main/docs/charts/east_gulf_coast-temperature.png)
 
-| Rank | Place | Population | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) |
-|---:|---|---:|---|---:|---:|---:|
-| 1 | New York City, New York | 8,804,190 | overcast clouds | 34.41 | 27.1 | 9.22 |
-| 2 | Brooklyn, New York | 2,736,074 | overcast clouds | 34.77 | 27.55 | 9.22 |
-| 3 | Queens, New York | 2,316,841 | overcast clouds | 35.1 | 27.1 | 11.01 |
-| 4 | Houston, Texas | 2,314,157 | clear sky | 53.31 | 52.2 | 9.22 |
-| 5 | San Antonio, Texas | 1,526,656 | broken clouds | 55.33 | 53.19 | 8.05 |
-| 6 | Manhattan, New York | 1,487,536 | overcast clouds | 34.21 | 25.79 | 11.5 |
-| 7 | The Bronx, New York | 1,385,108 | overcast clouds | 34.43 | 26.28 | 11.01 |
-| 8 | Dallas, Texas | 1,326,087 | clear sky | 49.53 | 46.17 | 8.05 |
-| 9 | Jacksonville, Florida | 1,009,833 | clear sky | 47.93 | 44.22 | 8.05 |
-| 10 | Fort Worth, Texas | 1,008,106 | haze | 48.4 | 44.8 | 8.05 |
-| 11 | Austin, Texas | 974,447 | clear sky | 53.94 | 52.18 | 6.91 |
-| 12 | Charlotte, North Carolina | 911,311 | clear sky | 31.82 | 27.16 | 4.7 |
-| 13 | El Paso, Texas | 678,815 | clear sky | 52.32 | 48.58 | 8.99 |
-| 14 | Boston, Massachusetts | 653,833 | overcast clouds | 32.7 | 26.35 | 7 |
-| 15 | Baltimore, Maryland | 585,708 | broken clouds | 33.06 | 29.95 | 3.44 |
-| 16 | South Boston, Massachusetts | 571,281 | overcast clouds | 32.63 | 30.04 | 3 |
-| 17 | Atlanta, Georgia | 510,823 | clear sky | 35.06 | 29.25 | 6.91 |
-| 18 | Miami, Florida | 487,014 | clear sky | 59.54 | 58.59 | 6.91 |
-| 19 | Raleigh, North Carolina | 482,295 | few clouds | 31.1 | 24.69 | 6.62 |
-| 20 | Staten Island, New York | 468,730 | clear sky | 32.97 | 25.34 | 9.22 |
-| 21 | Virginia Beach, Virginia | 454,808 | clear sky | 38.8 | 29.62 | 17.27 |
-| 22 | Tampa, Florida | 414,547 | clear sky | 51.12 | 49.59 | 6.91 |
-| 23 | Arlington, Texas | 388,125 | clear sky | 49.64 | 47.79 | 5.01 |
-| 24 | New Orleans, Louisiana | 362,701 | smoke | 47.3 | 46.2 | 3.44 |
-| 25 | West Raleigh, North Carolina | 338,759 | few clouds | 31.06 | 31.06 | 1.01 |
-| 26 | Orlando, Florida | 334,854 | clear sky | 51.87 | 50.05 | 9.22 |
-| 27 | Corpus Christi, Texas | 316,239 | overcast clouds | 59.67 | 59.32 | 6.91 |
-| 28 | Greensboro, North Carolina | 285,342 | scattered clouds | 28.92 | 25.21 | 3.44 |
-| 29 | Plano, Texas | 283,558 | clear sky | 48 | 43.21 | 11.01 |
-| 30 | Newark, New Jersey | 281,944 | broken clouds | 33.03 | 25 | 10 |
-| 31 | Jersey City, New Jersey | 264,290 | broken clouds | 33.71 | 25.84 | 10 |
-| 32 | Buffalo, New York | 258,071 | overcast clouds | 33.06 | 22.96 | 14.97 |
-| 33 | Durham, North Carolina | 257,636 | scattered clouds | 30.27 | 23.02 | 7.58 |
-| 34 | St. Petersburg, Florida | 257,083 | clear sky | 53.2 | 51.75 | 9.22 |
-| 35 | Laredo, Texas | 256,153 | broken clouds | 53.89 | 52.07 | 4.61 |
-| 36 | Lubbock, Texas | 249,042 | clear sky | 46.29 | 42.98 | 6.51 |
-| 37 | Winston-Salem, North Carolina | 241,218 | few clouds | 27.07 | 22.86 | 3.62 |
-| 38 | Norfolk, Virginia | 238,005 | few clouds | 38.66 | 29.14 | 18.41 |
-| 39 | Hialeah, Florida | 237,069 | clear sky | 59.45 | 58.48 | 6.91 |
-| 40 | Garland, Texas | 236,897 | clear sky | 48.4 | 47.46 | 3.44 |
+| Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
+|---:|---|---|---:|---:|---:|---|
+| 1 | New York City, New York | overcast clouds | 34.43 | 27.14 | 9.22 | NNW |
+| 2 | Brooklyn, New York | overcast clouds | 34.79 | 26.51 | 11.5 | N |
+| 3 | Queens, New York | overcast clouds | 35.13 | 26.92 | 11.5 | N |
+| 4 | Houston, Texas | clear sky | 53.46 | 52.36 | 11.5 | SE |
+| 5 | San Antonio, Texas | scattered clouds | 54.88 | 52.79 | 5.75 | S |
+| 6 | Manhattan, New York | overcast clouds | 34.3 | 26.11 | 11.01 | N |
+| 7 | The Bronx, New York | broken clouds | 34.39 | 27.09 | 9.22 | N |
+| 8 | Dallas, Texas | clear sky | 49.01 | 46.04 | 6.91 | S |
+| 9 | Jacksonville, Florida | clear sky | 47.25 | 43.39 | 8.05 | N |
+| 10 | Fort Worth, Texas | haze | 48.67 | 44.26 | 10.36 | S |
+| 11 | Austin, Texas | clear sky | 54.01 | 52.36 | 8.05 | S |
+| 12 | Charlotte, North Carolina | clear sky | 31.68 | 24.42 | 8.05 | NNE |
+| 13 | El Paso, Texas | clear sky | 51.46 | 47.66 | 10 | WNW |
+| 14 | Boston, Massachusetts | overcast clouds | 32.68 | 24.4 | 10.36 | N |
+| 15 | Baltimore, Maryland | few clouds | 32.59 | 32.59 | 0 | Calm |
+| 16 | South Boston, Massachusetts | overcast clouds | 32.59 | 24.28 | 10.36 | N |
+| 17 | Atlanta, Georgia | clear sky | 35.01 | 28.47 | 8.05 | NW |
+| 18 | Miami, Florida | clear sky | 59.65 | 58.66 | 6.91 | NNW |
+| 19 | Raleigh, North Carolina | few clouds | 30.81 | 30.81 | 1.01 | E |
+| 20 | Staten Island, New York | clear sky | 32.86 | 25.2 | 9.22 | NNW |
+| 21 | Virginia Beach, Virginia | scattered clouds | 38.82 | 28.76 | 20.71 | NNW |
+| 22 | Tampa, Florida | clear sky | 51.22 | 49.62 | 10.36 | N |
+| 23 | Arlington, Texas | clear sky | 49.71 | 47.34 | 5.99 | SE |
+| 24 | New Orleans, Louisiana | clear sky | 47.32 | 44.62 | 5.75 | E |
+| 25 | West Raleigh, North Carolina | few clouds | 30.45 | 30.45 | 1.01 | E |
+| 26 | Orlando, Florida | clear sky | 51.39 | 49.57 | 11.5 | N |
+| 27 | Corpus Christi, Texas | light rain | 60.12 | 59.77 | 6.91 | NNE |
+| 28 | Greensboro, North Carolina | clear sky | 28.4 | 28.4 | 0 | Calm |
+| 29 | Plano, Texas | clear sky | 47.62 | 42.75 | 11.01 | S |
+| 30 | Newark, New Jersey | broken clouds | 32.92 | 25.27 | 9.22 | NNW |
+| 31 | Jersey City, New Jersey | broken clouds | 33.69 | 26.22 | 9.22 | NNW |
+| 32 | Buffalo, New York | light snow | 32.97 | 23.27 | 13.8 | S |
+| 33 | Durham, North Carolina | scattered clouds | 30 | 22.69 | 7.58 | NNW |
+| 34 | St. Petersburg, Florida | clear sky | 53.4 | 51.82 | 10.36 | NNE |
+| 35 | Laredo, Texas | few clouds | 53.89 | 51.89 | 3.44 | N |
+| 36 | Lubbock, Texas | clear sky | 46.33 | 42.28 | 8.05 | S |
+| 37 | Winston-Salem, North Carolina | few clouds | 27.14 | 22.93 | 3.62 | N |
+| 38 | Norfolk, Virginia | few clouds | 38.43 | 28.83 | 18.41 | N |
+| 39 | Hialeah, Florida | clear sky | 59.13 | 58.08 | 4.61 | NNW |
+| 40 | Garland, Texas | clear sky | 47.82 | 45.21 | 5.75 | S |
 
 
 ## Hawaiian Islands
 
-Last successful collection: **2026-12-20T04:01:05.473792+00:00** (UTC)
+Last successful collection: **2026-12-20T04:12:00.136342+00:00** (UTC)
 
 Population-ranked locations: **20**
 
 ![Current temperatures](https://raw.githubusercontent.com/jmcausey/weather_api/main/docs/charts/hawaii-temperature.png)
 
-| Rank | Place | Population | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) |
-|---:|---|---:|---|---:|---:|---:|
-| 1 | Honolulu, Hawaii | 350,964 | shower rain | 74.08 | 74.71 | 14.97 |
-| 2 | East Honolulu, Hawaii | 49,914 | light rain | 74.03 | 74.66 | 13.8 |
-| 3 | Pearl City, Hawaii | 47,698 | shower rain | 73.69 | 74.34 | 14.97 |
-| 4 | Waiau-Pacific Palisades, Hawaii | 47,591 | shower rain | 73.13 | 73.76 | 14.97 |
-| 5 | Makakilo / Kapolei / Honokai Hale, Hawaii | 46,389 | light intensity drizzle | 73.35 | 73.9 | 14.97 |
-| 6 | Kalihi-Palama, Hawaii | 43,805 | shower rain | 74.28 | 74.93 | 14.97 |
-| 7 | Hilo, Hawaii | 43,263 | light rain | 71.15 | 72.01 | 6.91 |
-| 8 | Joint Base Pearl Harbor Hickam, Hawaii | 42,184 | shower rain | 74.16 | 74.84 | 14.97 |
-| 9 | Aliamanu / Salt Lakes / Foster Village, Hawaii | 38,833 | shower rain | 73.98 | 74.64 | 14.97 |
-| 10 | Kailua, Hawaii | 38,635 | light rain | 74.61 | 75.29 | 13.8 |
-| 11 | Waipahu, Hawaii | 38,216 | light intensity drizzle | 73.65 | 74.28 | 14.97 |
-| 12 | ʻEwa Gentry-West Loch, Hawaii | 35,828 | shower rain | 73.69 | 74.34 | 14.97 |
-| 13 | Kaneohe, Hawaii | 34,597 | shower rain | 73.9 | 74.52 | 14.97 |
-| 14 | Makiki / Lower Punchbowl / Tantalus, Hawaii | 31,434 | shower rain | 72.43 | 72.9 | 14.97 |
-| 15 | Hawai‘i Kai, Hawaii | 30,620 | light rain | 72.68 | 73.17 | 13.8 |
-| 16 | Airport, Hawaii | 28,916 | shower rain | 74.28 | 74.93 | 14.97 |
-| 17 | McCully - Moiliili, Hawaii | 28,249 | shower rain | 74.14 | 74.77 | 14.97 |
-| 18 | Mililani Town, Hawaii | 27,629 | light intensity drizzle | 71.62 | 72.1 | 14.97 |
-| 19 | Kahului, Hawaii | 26,337 | scattered clouds | 73.04 | 73.99 | 13 |
-| 20 | Liliha - Kapalama, Hawaii | 24,953 | shower rain | 72.28 | 72.73 | 14.97 |
+| Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
+|---:|---|---|---:|---:|---:|---|
+| 1 | Honolulu, Hawaii | shower rain | 74.12 | 74.75 | 15.01 | NE |
+| 2 | East Honolulu, Hawaii | light rain | 73.89 | 74.59 | 12.66 | ENE |
+| 3 | Pearl City, Hawaii | shower rain | 73.22 | 73.87 | 15.01 | NE |
+| 4 | Waiau-Pacific Palisades, Hawaii | shower rain | 72.66 | 73.26 | 15.01 | NE |
+| 5 | Makakilo / Kapolei / Honokai Hale, Hawaii | shower rain | 73.04 | 73.62 | 14.97 | NE |
+| 6 | Kalihi-Palama, Hawaii | shower rain | 74.25 | 74.89 | 15.01 | NE |
+| 7 | Hilo, Hawaii | light rain | 71.15 | 72.01 | 6.91 | WNW |
+| 8 | Joint Base Pearl Harbor Hickam, Hawaii | shower rain | 74.17 | 74.82 | 15.01 | NE |
+| 9 | Aliamanu / Salt Lakes / Foster Village, Hawaii | shower rain | 73.72 | 74.37 | 14.97 | NE |
+| 10 | Kailua, Hawaii | light rain | 73.6 | 74.28 | 12.66 | ENE |
+| 11 | Waipahu, Hawaii | shower rain | 73.15 | 73.78 | 15.01 | NE |
+| 12 | ʻEwa Gentry-West Loch, Hawaii | shower rain | 73.36 | 73.98 | 15.01 | NE |
+| 13 | Kaneohe, Hawaii | shower rain | 73.29 | 73.89 | 14.97 | NE |
+| 14 | Makiki / Lower Punchbowl / Tantalus, Hawaii | shower rain | 72.32 | 72.77 | 14.97 | NE |
+| 15 | Hawai‘i Kai, Hawaii | light rain | 72.46 | 73.02 | 12.66 | ENE |
+| 16 | Airport, Hawaii | shower rain | 74.32 | 74.93 | 15.01 | NE |
+| 17 | McCully - Moiliili, Hawaii | shower rain | 74.14 | 74.77 | 14.97 | NE |
+| 18 | Mililani Town, Hawaii | light intensity drizzle | 71.42 | 71.83 | 14.97 | NE |
+| 19 | Kahului, Hawaii | scattered clouds | 72.61 | 73.51 | 20.71 | NE |
+| 20 | Liliha - Kapalama, Hawaii | shower rain | 72.19 | 72.64 | 15.01 | NE |
 
 
 ## Caribbean Islands
 
-Last successful collection: **2026-12-20T04:01:05.473792+00:00** (UTC)
+Last successful collection: **2026-12-20T04:12:00.136342+00:00** (UTC)
 
 Population-ranked locations: **30**
 
 ![Current temperatures](https://raw.githubusercontent.com/jmcausey/weather_api/main/docs/charts/caribbean-temperature.png)
 
-| Rank | Place | Population | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) |
-|---:|---|---:|---|---:|---:|---:|
-| 1 | Santo Domingo, Nacional | 2,201,941 | few clouds | 74.35 | 75.63 | 0 |
-| 2 | Havana, Havana | 2,163,824 | scattered clouds | 71.53 | 71.58 | 18.86 |
-| 3 | Port-au-Prince, Ouest | 1,234,742 | overcast clouds | 84.29 | 88.3 | 5.12 |
-| 4 | Santiago de los Caballeros, Santiago Province | 1,200,000 | scattered clouds | 70.88 | 72.32 | 3 |
-| 5 | Kingston, Kingston | 937,700 | overcast clouds | 76.53 | 77.97 | 3.44 |
-| 6 | Santo Domingo Oeste, Santo Domingo Province | 701,269 | few clouds | 73.22 | 74.37 | 0 |
-| 7 | Santo Domingo Este, Santo Domingo Province | 700,000 | few clouds | 74.48 | 75.72 | 8.05 |
-| 8 | New Kingston, Saint Andrew Parish | 583,958 | overcast clouds | 76.01 | 77.45 | 3.44 |
-| 9 | Santiago de Cuba, Santiago de Cuba Province | 555,865 | scattered clouds | 70.77 | 71.78 | 6.04 |
-| 10 | Carrefour, Ouest | 511,345 | overcast clouds | 82.31 | 87.03 | 5.28 |
-| 11 | San Juan, San Juan | 418,140 | broken clouds | 76.66 | 77.97 | 1.01 |
-| 12 | Delmas, Ouest | 395,260 | overcast clouds | 83.82 | 86.72 | 5.17 |
-| 13 | Pétionville, Ouest | 376,834 | overcast clouds | 84.42 | 89.11 | 3.65 |
-| 14 | Camagüey, Camagüey | 347,562 | clear sky | 70.38 | 70.97 | 7.56 |
-| 15 | Holguín, Holguín Province | 319,102 | broken clouds | 74.8 | 76.21 | 7.56 |
-| 16 | Port-de-Paix, Nord-Ouest | 306,217 | overcast clouds | 78.33 | 79.66 | 4.14 |
-| 17 | Guantánamo, Guantánamo Province | 272,801 | broken clouds | 74.77 | 76.41 | 1.9 |
-| 18 | Saint-Marc, Artibonite | 266,642 | overcast clouds | 80.35 | 84.52 | 1.81 |
-| 19 | Cité Soleil, Ouest | 265,072 | overcast clouds | 82.13 | 84.43 | 6.11 |
-| 20 | Santa Clara, Villa Clara Province | 250,512 | broken clouds | 67.14 | 67.12 | 4.29 |
-| 21 | Almendares, Havana | 240,000 | scattered clouds | 71.49 | 71.55 | 19.73 |
-| 22 | Croix-des-Bouquets, Ouest | 229,127 | overcast clouds | 79.39 | 79.39 | 5.46 |
-| 23 | Nassau, New Providence | 227,940 | broken clouds | 73.38 | 72.72 | 14.97 |
-| 24 | Diez de Octubre, Havana | 227,293 | scattered clouds | 71.17 | 71.19 | 15.88 |
-| 25 | San Pedro de Macorís, San Pedro de Macorís | 217,899 | overcast clouds | 75.22 | 76.39 | 3.67 |
-| 26 | Arroyo Naranjo, Havana | 210,053 | scattered clouds | 70.84 | 70.83 | 11.99 |
-| 27 | La Romana, La Romana | 208,437 | few clouds | 73.65 | 75.13 | 0 |
-| 28 | Mantilla, Havana | 206,918 | scattered clouds | 70.95 | 70.95 | 14.16 |
-| 29 | Las Tunas, Las Tunas Province | 203,684 | few clouds | 72.5 | 73.54 | 8.14 |
-| 30 | Bayamón, Bayamón | 203,499 | broken clouds | 75.83 | 77.11 | 1.01 |
+| Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
+|---:|---|---|---:|---:|---:|---|
+| 1 | Santo Domingo, Nacional | few clouds | 74.44 | 75.72 | 0 | Calm |
+| 2 | Havana, Havana | few clouds | 72.03 | 72.14 | 11.5 | N |
+| 3 | Port-au-Prince, Ouest | overcast clouds | 84.27 | 88.56 | 5.12 | SE |
+| 4 | Santiago de los Caballeros, Santiago Province | broken clouds | 70.18 | 71.55 | 3 | N |
+| 5 | Kingston, Kingston | overcast clouds | 75.87 | 77.43 | 1.01 | NW |
+| 6 | Santo Domingo Oeste, Santo Domingo Province | overcast clouds | 74.41 | 75.63 | 3 | WNW |
+| 7 | Santo Domingo Este, Santo Domingo Province | scattered clouds | 74.55 | 75.79 | 6.91 | S |
+| 8 | New Kingston, Saint Andrew Parish | overcast clouds | 75.49 | 77.02 | 1.01 | NW |
+| 9 | Santiago de Cuba, Santiago de Cuba Province | scattered clouds | 75.49 | 76.87 | 6.91 | NNW |
+| 10 | Carrefour, Ouest | overcast clouds | 82.31 | 87.03 | 5.28 | SSE |
+| 11 | San Juan, San Juan | broken clouds | 76.66 | 78.03 | 1.01 | N |
+| 12 | Delmas, Ouest | overcast clouds | 83.79 | 86.92 | 5.17 | SE |
+| 13 | Pétionville, Ouest | overcast clouds | 84.36 | 89.31 | 3.65 | SE |
+| 14 | Camagüey, Camagüey | clear sky | 68.34 | 69.01 | 9.22 | N |
+| 15 | Holguín, Holguín Province | broken clouds | 72.9 | 74.59 | 2.3 | N |
+| 16 | Port-de-Paix, Nord-Ouest | overcast clouds | 78.33 | 79.66 | 4.14 | SSW |
+| 17 | Guantánamo, Guantánamo Province | broken clouds | 74.77 | 76.41 | 1.9 | NNW |
+| 18 | Saint-Marc, Artibonite | overcast clouds | 80.35 | 84.52 | 1.81 | ENE |
+| 19 | Cité Soleil, Ouest | overcast clouds | 82.11 | 84.6 | 6.11 | SE |
+| 20 | Santa Clara, Villa Clara Province | broken clouds | 67.14 | 67.12 | 4.29 | N |
+| 21 | Almendares, Havana | few clouds | 71.98 | 72.07 | 11.5 | N |
+| 22 | Croix-des-Bouquets, Ouest | overcast clouds | 79.38 | 79.38 | 5.46 | SE |
+| 23 | Nassau, New Providence | scattered clouds | 71.58 | 71.08 | 16.11 | N |
+| 24 | Diez de Octubre, Havana | few clouds | 71.67 | 71.74 | 11.5 | N |
+| 25 | San Pedro de Macorís, San Pedro de Macorís | overcast clouds | 75.24 | 76.46 | 3.67 | SSE |
+| 26 | Arroyo Naranjo, Havana | few clouds | 71.35 | 71.38 | 11.5 | N |
+| 27 | La Romana, La Romana | overcast clouds | 73.65 | 75.13 | 5.01 | S |
+| 28 | Mantilla, Havana | few clouds | 71.46 | 71.49 | 11.5 | N |
+| 29 | Las Tunas, Las Tunas Province | few clouds | 72.18 | 73.13 | 8.14 | NNW |
+| 30 | Bayamón, Bayamón | broken clouds | 76.05 | 77.34 | 1.01 | W |
 
