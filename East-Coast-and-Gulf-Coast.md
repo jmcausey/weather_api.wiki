@@ -2,7 +2,7 @@
 
 ## East Coast & Gulf Coast
 
-Last successful collection: **2026-12-22T00:38:24.249675+00:00** (UTC)
+Last successful collection: **2026-12-22T10:16:32.986514+00:00** (UTC)
 
 Population-ranked locations: **40**
 
@@ -10,44 +10,44 @@ Population-ranked locations: **40**
 
 | Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
 |---:|---|---|---:|---:|---:|---|
-| 1 | New York City, New York | clear sky | 48.29 | 42.46 | 14.97 | W |
-| 2 | Brooklyn, New York | clear sky | 48.67 | 42.94 | 14.97 | W |
-| 3 | Queens, New York | few clouds | 48.25 | 42.42 | 14.97 | W |
-| 4 | Houston, Texas | overcast clouds | 65.52 | 65.95 | 12.66 | ESE |
-| 5 | San Antonio, Texas | scattered clouds | 66.51 | 66.76 | 8.05 | SE |
-| 6 | Manhattan, New York | clear sky | 47.8 | 41.83 | 15.01 | W |
-| 7 | The Bronx, New York | clear sky | 46.53 | 43.68 | 5.75 | N |
-| 8 | Dallas, Texas | broken clouds | 64.65 | 64.9 | 12.66 | SSE |
-| 9 | Jacksonville, Florida | clear sky | 54.79 | 54.1 | 0 | Calm |
-| 10 | Fort Worth, Texas | broken clouds | 64.11 | 64.13 | 20.71 | SSE |
-| 11 | Austin, Texas | broken clouds | 67.26 | 67.82 | 10.36 | SE |
-| 12 | Charlotte, North Carolina | clear sky | 48.25 | 48.25 | 1.01 | SSW |
-| 13 | El Paso, Texas | dust | 66.24 | 63.73 | 17.27 | SW |
-| 14 | Boston, Massachusetts | few clouds | 39.85 | 36.28 | 5.01 | SW |
-| 15 | Baltimore, Maryland | few clouds | 44.76 | 43.3 | 3.44 | NW |
-| 16 | South Boston, Massachusetts | scattered clouds | 39.58 | 36.28 | 4.61 | WNW |
-| 17 | Atlanta, Georgia | clear sky | 46.96 | 46.96 | 0 | Calm |
-| 18 | Miami, Florida | overcast clouds | 72.03 | 72.37 | 4.61 | SE |
-| 19 | Raleigh, North Carolina | clear sky | 47.66 | 47.66 | 1.01 | SW |
-| 20 | Staten Island, New York | clear sky | 46.87 | 42.03 | 10.36 | W |
-| 21 | Virginia Beach, Virginia | clear sky | 48.18 | 47.21 | 3.44 | S |
-| 22 | Tampa, Florida | overcast clouds | 62.37 | 62.67 | 9.22 | E |
-| 23 | Arlington, Texas | broken clouds | 64.13 | 63.91 | 17.27 | SSE |
-| 24 | New Orleans, Louisiana | few clouds | 62.13 | 61.95 | 9.22 | E |
-| 25 | West Raleigh, North Carolina | clear sky | 47.23 | 45 | 4.94 | SW |
-| 26 | Orlando, Florida | scattered clouds | 62.76 | 63.21 | 4.61 | NNE |
-| 27 | Corpus Christi, Texas | few clouds | 63.79 | 64.06 | 6.91 | E |
-| 28 | Greensboro, North Carolina | clear sky | 47.01 | 43.88 | 6.42 | SW |
-| 29 | Plano, Texas | scattered clouds | 63.88 | 64.06 | 17 | S |
-| 30 | Newark, New Jersey | few clouds | 46.47 | 41.54 | 10.36 | W |
-| 31 | Jersey City, New Jersey | clear sky | 47.77 | 41.79 | 14.97 | W |
-| 32 | Buffalo, New York | overcast clouds | 34.88 | 31.41 | 4 | NW |
-| 33 | Durham, North Carolina | clear sky | 47.68 | 45.64 | 4.76 | WSW |
-| 34 | St. Petersburg, Florida | overcast clouds | 63.19 | 63.39 | 9.22 | E |
-| 35 | Laredo, Texas | clear sky | 62.89 | 62.73 | 9.22 | E |
-| 36 | Lubbock, Texas | clear sky | 64.58 | 61.54 | 12.66 | SW |
-| 37 | Winston-Salem, North Carolina | clear sky | 48.15 | 46.47 | 4.34 | SW |
-| 38 | Norfolk, Virginia | clear sky | 48.63 | 47.73 | 3.44 | SW |
-| 39 | Hialeah, Florida | clear sky | 71.87 | 72.19 | 4.61 | SE |
-| 40 | Garland, Texas | overcast clouds | 64.36 | 64.6 | 11.5 | S |
+| 1 | New York City, New York | clear sky | 38.1 | 30.65 | 11.5 | WNW |
+| 2 | Brooklyn, New York | clear sky | 38.25 | 30.83 | 11.5 | WNW |
+| 3 | Queens, New York | broken clouds | 38.08 | 30.63 | 11.5 | WNW |
+| 4 | Houston, Texas | fog | 64.63 | 65.32 | 9.22 | SE |
+| 5 | San Antonio, Texas | mist | 60.37 | 60.39 | 6.91 | SSE |
+| 6 | Manhattan, New York | clear sky | 37.63 | 30.07 | 11.5 | WNW |
+| 7 | The Bronx, New York | broken clouds | 37.44 | 29.82 | 11.5 | WNW |
+| 8 | Dallas, Texas | overcast clouds | 63.43 | 63.79 | 12.66 | S |
+| 9 | Jacksonville, Florida | mist | 47.14 | 46.02 | 3.44 | NNE |
+| 10 | Fort Worth, Texas | overcast clouds | 62.78 | 62.94 | 18.41 | SSE |
+| 11 | Austin, Texas | overcast clouds | 61.74 | 61.75 | 10.36 | SSW |
+| 12 | Charlotte, North Carolina | scattered clouds | 36.88 | 34.3 | 3.44 | NE |
+| 13 | El Paso, Texas | scattered clouds | 54.75 | 52.29 | 9.22 | SW |
+| 14 | Boston, Massachusetts | clear sky | 31.55 | 25.14 | 6.73 | W |
+| 15 | Baltimore, Maryland | clear sky | 36.21 | 36.21 | 0 | Calm |
+| 16 | South Boston, Massachusetts | clear sky | 31.19 | 25.47 | 5.75 | W |
+| 17 | Atlanta, Georgia | clear sky | 32.85 | 29.7 | 3.44 | NE |
+| 18 | Miami, Florida | broken clouds | 73.35 | 73.99 | 8.05 | E |
+| 19 | Raleigh, North Carolina | scattered clouds | 40.84 | 40.84 | 0 | Calm |
+| 20 | Staten Island, New York | clear sky | 36.43 | 29.59 | 9.22 | W |
+| 21 | Virginia Beach, Virginia | overcast clouds | 47.91 | 43.74 | 9.22 | ENE |
+| 22 | Tampa, Florida | overcast clouds | 62.87 | 63.03 | 9.22 | E |
+| 23 | Arlington, Texas | overcast clouds | 63.48 | 63.52 | 16.11 | S |
+| 24 | New Orleans, Louisiana | moderate rain | 59.77 | 59.4 | 8.05 | E |
+| 25 | West Raleigh, North Carolina | scattered clouds | 40.53 | 40.53 | 0 | Calm |
+| 26 | Orlando, Florida | overcast clouds | 62.55 | 62.92 | 6.91 | NE |
+| 27 | Corpus Christi, Texas | fog | 63.18 | 63.7 | 3.44 | N |
+| 28 | Greensboro, North Carolina | scattered clouds | 37.62 | 35.15 | 3.44 | NNE |
+| 29 | Plano, Texas | overcast clouds | 62.96 | 63.19 | 20 | S |
+| 30 | Newark, New Jersey | scattered clouds | 35.78 | 28.8 | 9.22 | W |
+| 31 | Jersey City, New Jersey | clear sky | 37.09 | 29.39 | 11.5 | WNW |
+| 32 | Buffalo, New York | overcast clouds | 30.43 | 26.94 | 3.44 | WSW |
+| 33 | Durham, North Carolina | scattered clouds | 40.84 | 40.84 | 0 | Calm |
+| 34 | St. Petersburg, Florida | light rain | 63.7 | 63.9 | 13 | ENE |
+| 35 | Laredo, Texas | mist | 61.09 | 61.32 | 12.66 | SE |
+| 36 | Lubbock, Texas | clear sky | 46.58 | 42.58 | 8.05 | SSW |
+| 37 | Winston-Salem, North Carolina | clear sky | 35.76 | 31.84 | 4.61 | N |
+| 38 | Norfolk, Virginia | clear sky | 47.77 | 42.76 | 11.5 | ENE |
+| 39 | Hialeah, Florida | overcast clouds | 73.31 | 74.01 | 8.05 | E |
+| 40 | Garland, Texas | overcast clouds | 62.96 | 63.23 | 10.36 | S |
 
