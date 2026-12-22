@@ -2,7 +2,7 @@
 
 ## West Coast
 
-Last successful collection: **2026-12-22T10:16:32.986514+00:00** (UTC)
+Last successful collection: **2026-12-22T19:21:03.522269+00:00** (UTC)
 
 Population-ranked locations: **30**
 
@@ -10,34 +10,34 @@ Population-ranked locations: **30**
 
 | Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Los Angeles, California | clear sky | 51.73 | 48.76 | 10.36 | NNW |
-| 2 | San Diego, California | scattered clouds | 52.2 | 49.69 | 18.99 | N |
-| 3 | San Jose, California | clear sky | 39.29 | 35.96 | 4.61 | W |
-| 4 | San Francisco, California | clear sky | 46.26 | 43.21 | 5.99 | NW |
-| 5 | Seattle, Washington | mist | 32.41 | 27.93 | 4.61 | SE |
-| 6 | Portland, Oregon | overcast clouds | 37.33 | 31.91 | 7 | W |
-| 7 | Fresno, California | clear sky | 38.26 | 33.1 | 6.91 | NNW |
-| 8 | Sacramento, California | mist | 37.11 | 37.11 | 0 | Calm |
-| 9 | Long Beach, California | clear sky | 53.2 | 50.49 | 17.27 | WNW |
-| 10 | Oakland, California | few clouds | 44.33 | 40.35 | 7 | NNW |
-| 11 | Bakersfield, California | overcast clouds | 39.49 | 39.49 | 0 | Calm |
-| 12 | Anaheim, California | clear sky | 51.08 | 48.29 | 14.97 | WNW |
-| 13 | Riverside, California | clear sky | 45.64 | 42.62 | 5.75 | W |
-| 14 | Santa Ana, California | clear sky | 51.19 | 48.4 | 14.97 | WNW |
-| 15 | Stockton, California | clear sky | 36.03 | 32.16 | 4.61 | NW |
-| 16 | Anchorage, Alaska | broken clouds | 14.36 | 4.32 | 6.91 | NNW |
-| 17 | Chula Vista, California | broken clouds | 51.48 | 49.01 | 9.22 | NNE |
-| 18 | Irvine, California | clear sky | 51.06 | 48.51 | 9.22 | NW |
-| 19 | Tri-Cities, Washington | clear sky | 28.92 | 28.92 | 1.01 | S |
-| 20 | Fremont, California | clear sky | 40.44 | 40.44 | 0 | Calm |
-| 21 | Spokane, Washington | clear sky | 23 | 13.06 | 9.22 | WNW |
-| 22 | Tacoma, Washington | overcast clouds | 32.9 | 32.9 | 1.99 | SSE |
-| 23 | San Bernardino, California | clear sky | 44.69 | 42.73 | 4 | NW |
-| 24 | Fontana, California | clear sky | 43.83 | 41.74 | 4 | NW |
-| 25 | Modesto, California | clear sky | 40.46 | 33.6 | 11.5 | NW |
-| 26 | Oxnard, California | clear sky | 50.45 | 47.44 | 13.8 | WNW |
-| 27 | Moreno Valley, California | clear sky | 44.01 | 40.53 | 5.99 | N |
-| 28 | Huntington Beach, California | clear sky | 52.65 | 49.96 | 14.97 | WNW |
-| 29 | Glendale, California | clear sky | 50.32 | 47.32 | 10.36 | NNW |
-| 30 | Vancouver, Washington | overcast clouds | 36.88 | 33.13 | 4.61 | SSW |
+| 1 | Los Angeles, California | clear sky | 58.15 | 55.36 | 17.27 | NW |
+| 2 | San Diego, California | clear sky | 58.21 | 55.62 | 16.11 | N |
+| 3 | San Jose, California | few clouds | 49.86 | 47.01 | 7 | WNW |
+| 4 | San Francisco, California | few clouds | 51.75 | 49.59 | 5.01 | W |
+| 5 | Seattle, Washington | mist | 34.97 | 29.14 | 6.91 | SSE |
+| 6 | Portland, Oregon | overcast clouds | 39.74 | 34.83 | 7 | WSW |
+| 7 | Fresno, California | mist | 39.11 | 34.88 | 5.75 | SSE |
+| 8 | Sacramento, California | clear sky | 47.21 | 43.86 | 6.91 | WNW |
+| 9 | Long Beach, California | clear sky | 59.61 | 56.97 | 18.41 | NW |
+| 10 | Oakland, California | clear sky | 51.73 | 49.51 | 3 | NW |
+| 11 | Bakersfield, California | broken clouds | 44.87 | 40.5 | 8.05 | W |
+| 12 | Anaheim, California | clear sky | 59.16 | 56.46 | 13.8 | NNW |
+| 13 | Riverside, California | clear sky | 55.45 | 52.43 | 19.57 | N |
+| 14 | Santa Ana, California | few clouds | 59.4 | 56.73 | 13.8 | NNW |
+| 15 | Stockton, California | clear sky | 47.79 | 43.57 | 9.22 | NW |
+| 16 | Anchorage, Alaska | clear sky | 19.13 | 9.14 | 8.05 | WNW |
+| 17 | Chula Vista, California | few clouds | 58.03 | 55.45 | 12.66 | N |
+| 18 | Irvine, California | few clouds | 59.41 | 56.98 | 5.75 | NNW |
+| 19 | Tri-Cities, Washington | clear sky | 34.41 | 30.25 | 4.61 | NNE |
+| 20 | Fremont, California | clear sky | 49.55 | 47.26 | 5.75 | NW |
+| 21 | Spokane, Washington | scattered clouds | 26.22 | 17.02 | 9.22 | WNW |
+| 22 | Tacoma, Washington | mist | 31.62 | 27.01 | 4.61 | SSE |
+| 23 | San Bernardino, California | clear sky | 54.79 | 51.75 | 13 | NE |
+| 24 | Fontana, California | clear sky | 53.85 | 50.86 | 9.22 | N |
+| 25 | Modesto, California | clear sky | 48.72 | 43.63 | 12.66 | NW |
+| 26 | Oxnard, California | clear sky | 57.78 | 55.04 | 8.05 | E |
+| 27 | Moreno Valley, California | clear sky | 52.48 | 49.12 | 19.57 | N |
+| 28 | Huntington Beach, California | few clouds | 59.86 | 57.24 | 13.8 | NNW |
+| 29 | Glendale, California | clear sky | 56.93 | 54.1 | 16.11 | NNW |
+| 30 | Vancouver, Washington | overcast clouds | 39.2 | 37.47 | 3 | S |
 

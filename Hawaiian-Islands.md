@@ -2,7 +2,7 @@
 
 ## Hawaiian Islands
 
-Last successful collection: **2026-12-22T10:16:32.986514+00:00** (UTC)
+Last successful collection: **2026-12-22T19:21:03.522269+00:00** (UTC)
 
 Population-ranked locations: **20**
 
@@ -10,24 +10,24 @@ Population-ranked locations: **20**
 
 | Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Honolulu, Hawaii | light rain | 70.88 | 71.76 | 4 | ENE |
-| 2 | East Honolulu, Hawaii | light rain | 71.15 | 72.05 | 16.11 | NE |
-| 3 | Pearl City, Hawaii | heavy intensity rain | 70.5 | 71.44 | 4.61 | NNW |
-| 4 | Waiau-Pacific Palisades, Hawaii | heavy intensity rain | 69.94 | 70.83 | 4.61 | NNW |
-| 5 | Makakilo / Kapolei / Honokai Hale, Hawaii | light rain | 69.78 | 70.65 | 4.61 | NNW |
-| 6 | Kalihi-Palama, Hawaii | light rain | 71.06 | 71.96 | 1.01 | ENE |
-| 7 | Hilo, Hawaii | moderate rain | 69.76 | 71.01 | 3.44 | WNW |
-| 8 | Joint Base Pearl Harbor Hickam, Hawaii | heavy intensity rain | 71.04 | 71.98 | 4.61 | NNW |
-| 9 | Aliamanu / Salt Lakes / Foster Village, Hawaii | heavy intensity rain | 70.84 | 71.76 | 4.61 | NNW |
-| 10 | Kailua, Hawaii | light rain | 72.27 | 73.24 | 16.11 | NE |
-| 11 | Waipahu, Hawaii | heavy intensity rain | 70.27 | 71.19 | 4.61 | NNW |
-| 12 | ʻEwa Gentry-West Loch, Hawaii | moderate rain | 70.25 | 71.15 | 4.61 | NNW |
-| 13 | Kaneohe, Hawaii | light rain | 70.52 | 71.4 | 0 | Calm |
-| 14 | Makiki / Lower Punchbowl / Tantalus, Hawaii | light rain | 69.24 | 69.96 | 4 | ENE |
-| 15 | Hawai‘i Kai, Hawaii | light rain | 70.56 | 71.4 | 16.11 | NE |
-| 16 | Airport, Hawaii | light rain | 71.04 | 71.94 | 4.61 | NNW |
-| 17 | McCully - Moiliili, Hawaii | light rain | 70.99 | 71.87 | 4 | ENE |
-| 18 | Mililani Town, Hawaii | heavy intensity rain | 68.09 | 68.77 | 4.61 | NNW |
-| 19 | Kahului, Hawaii | light rain | 71.8 | 72.54 | 14.97 | NE |
-| 20 | Liliha - Kapalama, Hawaii | light rain | 69.08 | 69.78 | 4 | ENE |
+| 1 | Honolulu, Hawaii | few clouds | 74.26 | 75.11 | 12.66 | ENE |
+| 2 | East Honolulu, Hawaii | scattered clouds | 74.05 | 75 | 12.66 | ENE |
+| 3 | Pearl City, Hawaii | light rain | 74.19 | 75.11 | 8.05 | NE |
+| 4 | Waiau-Pacific Palisades, Hawaii | light rain | 73.67 | 74.55 | 8.05 | NE |
+| 5 | Makakilo / Kapolei / Honokai Hale, Hawaii | light rain | 74.16 | 74.98 | 8.05 | NE |
+| 6 | Kalihi-Palama, Hawaii | few clouds | 74.52 | 75.38 | 12.66 | ENE |
+| 7 | Hilo, Hawaii | mist | 72.01 | 73.38 | 4.61 | W |
+| 8 | Joint Base Pearl Harbor Hickam, Hawaii | light rain | 74.77 | 75.65 | 8.05 | NE |
+| 9 | Aliamanu / Salt Lakes / Foster Village, Hawaii | light rain | 74.59 | 75.42 | 12.66 | ENE |
+| 10 | Kailua, Hawaii | scattered clouds | 74.88 | 75.72 | 12.66 | ENE |
+| 11 | Waipahu, Hawaii | light rain | 74.1 | 75.02 | 8.05 | NE |
+| 12 | ʻEwa Gentry-West Loch, Hawaii | light rain | 74.28 | 75.16 | 8.05 | NE |
+| 13 | Kaneohe, Hawaii | scattered clouds | 74.01 | 74.82 | 12.66 | ENE |
+| 14 | Makiki / Lower Punchbowl / Tantalus, Hawaii | few clouds | 72.55 | 73.22 | 12.66 | ENE |
+| 15 | Hawai‘i Kai, Hawaii | scattered clouds | 73.44 | 74.34 | 12.66 | ENE |
+| 16 | Airport, Hawaii | light rain | 74.75 | 75.6 | 8.05 | NE |
+| 17 | McCully - Moiliili, Hawaii | few clouds | 74.17 | 75 | 12.66 | ENE |
+| 18 | Mililani Town, Hawaii | light rain | 71.44 | 72.18 | 8.05 | NE |
+| 19 | Kahului, Hawaii | few clouds | 75.61 | 76.68 | 16.11 | NNE |
+| 20 | Liliha - Kapalama, Hawaii | few clouds | 72.48 | 73.15 | 12.66 | ENE |
 
