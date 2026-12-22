@@ -6,7 +6,7 @@ Weather observations and forecasts are supplied by OpenWeatherMap. Tropical cycl
 
 ## NOAA / National Hurricane Center
 
-Feed collected: **2026-12-21T23:16:00.495678+00:00** (UTC)
+Feed collected: **2026-12-22T04:15:10.200891+00:00** (UTC)
 
 Primary source: [NHC active storms](https://www.nhc.noaa.gov/CurrentStorms.json).
 
