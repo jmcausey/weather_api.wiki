@@ -2,7 +2,7 @@
 
 ## East Coast & Gulf Coast
 
-Last successful collection: **2026-12-23T10:02:23.513822+00:00** (UTC)
+Last successful collection: **2026-12-23T19:00:49.263088+00:00** (UTC)
 
 Population-ranked locations: **40**
 
@@ -10,44 +10,44 @@ Population-ranked locations: **40**
 
 | Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
 |---:|---|---|---:|---:|---:|---|
-| 1 | New York City, New York | overcast clouds | 44.51 | 40.62 | 6.91 | N |
-| 2 | Brooklyn, New York | overcast clouds | 45.45 | 41.2 | 8.05 | NNE |
-| 3 | Queens, New York | overcast clouds | 45.07 | 41.94 | 5.75 | ENE |
-| 4 | Houston, Texas | broken clouds | 61.59 | 61.39 | 28.77 | NNW |
-| 5 | San Antonio, Texas | thunderstorm | 57.04 | 54.55 | 12.66 | NW |
-| 6 | Manhattan, New York | overcast clouds | 43.3 | 38.59 | 8.05 | NNE |
-| 7 | The Bronx, New York | overcast clouds | 43.23 | 39.76 | 5.75 | NE |
-| 8 | Dallas, Texas | clear sky | 52.57 | 50.68 | 13 | W |
-| 9 | Jacksonville, Florida | overcast clouds | 68.58 | 69.46 | 10.36 | SSE |
-| 10 | Fort Worth, Texas | clear sky | 49.53 | 43.07 | 19.57 | WNW |
-| 11 | Austin, Texas | thunderstorm | 58.5 | 56.53 | 8.05 | NNW |
-| 12 | Charlotte, North Carolina | mist | 50.79 | 50.09 | 6.91 | ENE |
-| 13 | El Paso, Texas | few clouds | 35.76 | 26.83 | 13.8 | NW |
-| 14 | Boston, Massachusetts | few clouds | 35.26 | 27.59 | 10.36 | SSE |
-| 15 | Baltimore, Maryland | broken clouds | 42.51 | 39.72 | 4.61 | NE |
-| 16 | South Boston, Massachusetts | few clouds | 34.45 | 26.58 | 10.36 | SSE |
-| 17 | Atlanta, Georgia | heavy intensity rain | 52.83 | 51.8 | 10.36 | E |
-| 18 | Miami, Florida | few clouds | 74.82 | 75.76 | 11.5 | SE |
-| 19 | Raleigh, North Carolina | broken clouds | 50.49 | 49.37 | 6.91 | E |
-| 20 | Staten Island, New York | overcast clouds | 43.81 | 38.23 | 10.36 | NE |
-| 21 | Virginia Beach, Virginia | broken clouds | 59.77 | 59.49 | 6.91 | SSE |
-| 22 | Tampa, Florida | overcast clouds | 68.47 | 69.44 | 9.22 | ESE |
-| 23 | Arlington, Texas | clear sky | 51.06 | 48.92 | 13 | NW |
-| 24 | New Orleans, Louisiana | heavy intensity rain | 66.99 | 67.62 | 12.66 | SW |
-| 25 | West Raleigh, North Carolina | overcast clouds | 49.91 | 46.67 | 7.99 | SE |
-| 26 | Orlando, Florida | overcast clouds | 69.51 | 70.48 | 6.91 | SSE |
-| 27 | Corpus Christi, Texas | mist | 70.65 | 71.69 | 12.66 | WNW |
-| 28 | Greensboro, North Carolina | overcast clouds | 46.6 | 43.14 | 6.91 | ENE |
-| 29 | Plano, Texas | light rain | 50.27 | 48.38 | 14.97 | NW |
-| 30 | Newark, New Jersey | broken clouds | 41.59 | 37.11 | 6.91 | N |
-| 31 | Jersey City, New Jersey | overcast clouds | 43.14 | 38.39 | 8.05 | NNE |
-| 32 | Buffalo, New York | broken clouds | 44.06 | 38.98 | 9.22 | SE |
-| 33 | Durham, North Carolina | broken clouds | 48.9 | 45.91 | 6.91 | E |
-| 34 | St. Petersburg, Florida | overcast clouds | 68.13 | 69.01 | 8.99 | E |
-| 35 | Laredo, Texas | clear sky | 64.69 | 63.45 | 14.97 | NNW |
-| 36 | Lubbock, Texas | overcast clouds | 29.28 | 20.16 | 10.38 | NNW |
-| 37 | Winston-Salem, North Carolina | moderate rain | 47.01 | 43.63 | 6.91 | NNE |
-| 38 | Norfolk, Virginia | scattered clouds | 60.64 | 60.21 | 12.66 | SSE |
-| 39 | Hialeah, Florida | broken clouds | 75.13 | 76.19 | 8.05 | SE |
-| 40 | Garland, Texas | overcast clouds | 51.33 | 49.41 | 14.97 | NW |
+| 1 | New York City, New York | broken clouds | 60.71 | 60.15 | 12.66 | SSE |
+| 2 | Brooklyn, New York | broken clouds | 60.46 | 59.83 | 12.66 | SSE |
+| 3 | Queens, New York | broken clouds | 60.3 | 59.68 | 21 | SSE |
+| 4 | Houston, Texas | clear sky | 58.59 | 56.68 | 20.71 | NW |
+| 5 | San Antonio, Texas | clear sky | 57 | 54.05 | 20.71 | NNW |
+| 6 | Manhattan, New York | overcast clouds | 60.57 | 59.9 | 18.41 | SSE |
+| 7 | The Bronx, New York | overcast clouds | 60.73 | 60.12 | 9.24 | SE |
+| 8 | Dallas, Texas | broken clouds | 44.19 | 33.71 | 32.99 | W |
+| 9 | Jacksonville, Florida | overcast clouds | 76.91 | 78.12 | 10.36 | S |
+| 10 | Fort Worth, Texas | scattered clouds | 43.95 | 38.53 | 10 | NNW |
+| 11 | Austin, Texas | clear sky | 53.67 | 50.9 | 12.66 | NW |
+| 12 | Charlotte, North Carolina | heavy intensity rain | 60.93 | 61.29 | 10.36 | SE |
+| 13 | El Paso, Texas | few clouds | 39.33 | 29.43 | 20.71 | WNW |
+| 14 | Boston, Massachusetts | overcast clouds | 47.89 | 45.3 | 5.75 | E |
+| 15 | Baltimore, Maryland | overcast clouds | 59.83 | 59.79 | 9.22 | SE |
+| 16 | South Boston, Massachusetts | overcast clouds | 48.29 | 48.29 | 1.01 | NE |
+| 17 | Atlanta, Georgia | overcast clouds | 62.83 | 62.76 | 8.05 | ESE |
+| 18 | Miami, Florida | broken clouds | 82.54 | 88.23 | 17.27 | SSE |
+| 19 | Raleigh, North Carolina | mist | 66.36 | 66.79 | 11.5 | SE |
+| 20 | Staten Island, New York | overcast clouds | 59.63 | 58.77 | 12.66 | SSE |
+| 21 | Virginia Beach, Virginia | broken clouds | 68.79 | 68.85 | 23.02 | SSE |
+| 22 | Tampa, Florida | broken clouds | 81.75 | 87.26 | 17.27 | S |
+| 23 | Arlington, Texas | overcast clouds | 44.19 | 36.9 | 16.11 | NW |
+| 24 | New Orleans, Louisiana | broken clouds | 73.8 | 75.29 | 18.41 | SW |
+| 25 | West Raleigh, North Carolina | overcast clouds | 65.84 | 66.25 | 10.36 | SE |
+| 26 | Orlando, Florida | broken clouds | 82 | 87.12 | 19.57 | S |
+| 27 | Corpus Christi, Texas | clear sky | 66.9 | 64.62 | 25.32 | NNW |
+| 28 | Greensboro, North Carolina | moderate rain | 60.15 | 59.92 | 1.99 | ENE |
+| 29 | Plano, Texas | overcast clouds | 42.8 | 33.31 | 24 | NNW |
+| 30 | Newark, New Jersey | overcast clouds | 60.33 | 59.68 | 12.66 | SSE |
+| 31 | Jersey City, New Jersey | broken clouds | 60.66 | 60.04 | 12.66 | SSE |
+| 32 | Buffalo, New York | moderate rain | 54.86 | 54.09 | 13.8 | SSE |
+| 33 | Durham, North Carolina | mist | 64.44 | 64.99 | 11.5 | SE |
+| 34 | St. Petersburg, Florida | clear sky | 78.22 | 79.47 | 19.57 | S |
+| 35 | Laredo, Texas | clear sky | 64.69 | 61.79 | 20.71 | N |
+| 36 | Lubbock, Texas | scattered clouds | 36.28 | 30.52 | 7.23 | N |
+| 37 | Winston-Salem, North Carolina | moderate rain | 59.74 | 59.92 | 14.41 | SE |
+| 38 | Norfolk, Virginia | overcast clouds | 69.51 | 69.55 | 19.57 | SSE |
+| 39 | Hialeah, Florida | broken clouds | 82.62 | 88.65 | 17.27 | SSE |
+| 40 | Garland, Texas | overcast clouds | 43.45 | 34.38 | 23.02 | NW |
 

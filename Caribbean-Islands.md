@@ -2,7 +2,7 @@
 
 ## Caribbean Islands
 
-Last successful collection: **2026-12-23T10:02:23.513822+00:00** (UTC)
+Last successful collection: **2026-12-23T19:00:49.263088+00:00** (UTC)
 
 Population-ranked locations: **30**
 
@@ -10,34 +10,34 @@ Population-ranked locations: **30**
 
 | Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Santo Domingo, Nacional | light rain | 77.74 | 79.45 | 3 | ENE |
-| 2 | Havana, Havana | clear sky | 75.43 | 77 | 8.46 | SE |
-| 3 | Port-au-Prince, Ouest | few clouds | 82.33 | 88.54 | 10.25 | ESE |
-| 4 | Santiago de los Caballeros, Santiago Province | scattered clouds | 72.09 | 73.65 | 11.01 | ESE |
-| 5 | Kingston, Kingston | scattered clouds | 75.92 | 77.25 | 3 | SSW |
-| 6 | Santo Domingo Oeste, Santo Domingo Province | light rain | 76.01 | 77.59 | 3 | ENE |
-| 7 | Santo Domingo Este, Santo Domingo Province | broken clouds | 77.74 | 79.45 | 4.25 | NNW |
-| 8 | New Kingston, Saint Andrew Parish | scattered clouds | 75.54 | 76.84 | 3 | SSW |
-| 9 | Santiago de Cuba, Santiago de Cuba Province | overcast clouds | 70.27 | 71.51 | 3.18 | NNW |
-| 10 | Carrefour, Ouest | clear sky | 81.19 | 85.89 | 10.2 | ESE |
-| 11 | San Juan, San Juan | few clouds | 74.86 | 76.28 | 1.01 | S |
-| 12 | Delmas, Ouest | few clouds | 81.75 | 87.49 | 10.04 | ESE |
-| 13 | Pétionville, Ouest | few clouds | 82.71 | 89.67 | 7.11 | ESE |
-| 14 | Camagüey, Camagüey | scattered clouds | 73.33 | 74.79 | 6.24 | E |
-| 15 | Holguín, Holguín Province | few clouds | 73.67 | 75.2 | 5.14 | E |
-| 16 | Port-de-Paix, Nord-Ouest | broken clouds | 76.62 | 78.31 | 2.86 | SE |
-| 17 | Guantánamo, Guantánamo Province | overcast clouds | 72.46 | 73.87 | 1.68 | NW |
-| 18 | Saint-Marc, Artibonite | scattered clouds | 77.99 | 79.57 | 2.13 | ENE |
-| 19 | Cité Soleil, Ouest | few clouds | 80.13 | 83.95 | 12.37 | ESE |
-| 20 | Santa Clara, Villa Clara Province | clear sky | 71.13 | 72.41 | 7.38 | ESE |
-| 21 | Almendares, Havana | clear sky | 75.69 | 77.23 | 8.84 | SE |
-| 22 | Croix-des-Bouquets, Ouest | few clouds | 78.73 | 78.73 | 10.49 | ESE |
-| 23 | Nassau, New Providence | scattered clouds | 75.18 | 76.53 | 9.22 | ESE |
-| 24 | Diez de Octubre, Havana | clear sky | 74.62 | 76.06 | 7.65 | SE |
-| 25 | San Pedro de Macorís, San Pedro de Macorís | broken clouds | 77.61 | 79.36 | 5.21 | ENE |
-| 26 | Arroyo Naranjo, Havana | clear sky | 73.33 | 74.79 | 7.74 | SE |
-| 27 | La Romana, La Romana | few clouds | 78.66 | 80.37 | 8.01 | E |
-| 28 | Mantilla, Havana | clear sky | 73.85 | 75.25 | 7.61 | SE |
-| 29 | Las Tunas, Las Tunas Province | few clouds | 73.17 | 74.61 | 4.9 | E |
-| 30 | Bayamón, Bayamón | few clouds | 74.97 | 76.48 | 1.99 | WSW |
+| 1 | Santo Domingo, Nacional | light rain | 87.67 | 97.27 | 11.5 | SSE |
+| 2 | Havana, Havana | clear sky | 86.52 | 96.35 | 15.01 | SSE |
+| 3 | Port-au-Prince, Ouest | few clouds | 91.27 | 99.77 | 13.8 | ESE |
+| 4 | Santiago de los Caballeros, Santiago Province | few clouds | 86.94 | 91.02 | 11.5 | E |
+| 5 | Kingston, Kingston | clear sky | 90.18 | 97.9 | 14.97 | SE |
+| 6 | Santo Domingo Oeste, Santo Domingo Province | light rain | 85.35 | 91.98 | 11.5 | SSE |
+| 7 | Santo Domingo Este, Santo Domingo Province | scattered clouds | 87.48 | 97.29 | 12.66 | SSE |
+| 8 | New Kingston, Saint Andrew Parish | clear sky | 89.96 | 97.93 | 14.97 | SE |
+| 9 | Santiago de Cuba, Santiago de Cuba Province | clear sky | 83.5 | 87.46 | 9.15 | SSE |
+| 10 | Carrefour, Ouest | few clouds | 91.31 | 99.86 | 13.8 | ESE |
+| 11 | San Juan, San Juan | light rain | 88.75 | 93.15 | 11.5 | S |
+| 12 | Delmas, Ouest | few clouds | 90.37 | 97.79 | 13.8 | ESE |
+| 13 | Pétionville, Ouest | few clouds | 87.49 | 92.03 | 13.8 | ESE |
+| 14 | Camagüey, Camagüey | few clouds | 87.42 | 93.09 | 5.17 | SSE |
+| 15 | Holguín, Holguín Province | few clouds | 89.55 | 94.19 | 8.48 | SSE |
+| 16 | Port-de-Paix, Nord-Ouest | clear sky | 81.55 | 86.63 | 5.79 | N |
+| 17 | Guantánamo, Guantánamo Province | clear sky | 86.47 | 92.39 | 8.93 | SSE |
+| 18 | Saint-Marc, Artibonite | clear sky | 86.68 | 92.43 | 3.09 | WNW |
+| 19 | Cité Soleil, Ouest | few clouds | 91.72 | 100.8 | 13.8 | ESE |
+| 20 | Santa Clara, Villa Clara Province | clear sky | 87.4 | 93.06 | 9.28 | SSE |
+| 21 | Almendares, Havana | clear sky | 86.49 | 96.26 | 15.55 | SSE |
+| 22 | Croix-des-Bouquets, Ouest | few clouds | 91.02 | 99.21 | 13.8 | ESE |
+| 23 | Nassau, New Providence | scattered clouds | 82.38 | 88.14 | 14.97 | SSE |
+| 24 | Diez de Octubre, Havana | clear sky | 86.16 | 95.47 | 14.12 | SSE |
+| 25 | San Pedro de Macorís, San Pedro de Macorís | clear sky | 86.92 | 95.47 | 10.18 | SE |
+| 26 | Arroyo Naranjo, Havana | clear sky | 85.84 | 94.68 | 14.83 | SSE |
+| 27 | La Romana, La Romana | scattered clouds | 86.65 | 94.86 | 11.5 | S |
+| 28 | Mantilla, Havana | clear sky | 85.95 | 94.95 | 14.12 | SSE |
+| 29 | Las Tunas, Las Tunas Province | few clouds | 91.38 | 94.87 | 6.96 | SE |
+| 30 | Bayamón, Bayamón | light rain | 88.14 | 93.67 | 11.5 | S |
 
