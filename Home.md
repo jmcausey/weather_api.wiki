@@ -15,165 +15,177 @@ No active tropical cyclones are listed in the current NHC feed.
 
 ## Texas Top Twenty
 
-Last successful collection: **2026-12-24T01:29:40.443882+00:00** (UTC)
+Last successful collection: **2026-12-24T10:25:26.501380+00:00** (UTC)
 
-Population-ranked locations: **20**
+Population-ranked locations: **0**
 
 ![Current temperatures](https://raw.githubusercontent.com/jmcausey/weather_api/main/docs/charts/texas-temperature.png)
 
 | Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Houston, Texas | clear sky | 48.49 | 40.87 | 24.16 | NNW |
-| 2 | San Antonio, Texas | clear sky | 47.23 | 40.82 | 16.11 | N |
-| 3 | Dallas, Texas | clear sky | 42.06 | 35.2 | 12.66 | NNW |
-| 4 | Fort Worth, Texas | clear sky | 40.28 | 33.39 | 11.5 | NNW |
-| 5 | Austin, Texas | clear sky | 45.28 | 38.61 | 14.97 | NNW |
-| 6 | El Paso, Texas | smoke | 38.55 | 31.03 | 11.99 | N |
-| 7 | Arlington, Texas | clear sky | 41.13 | 32.95 | 16.11 | NNW |
-| 8 | Corpus Christi, Texas | few clouds | 56.53 | 53.73 | 24.16 | NNE |
-| 9 | Plano, Texas | clear sky | 40.32 | 36.14 | 5.99 | NNW |
-| 10 | Laredo, Texas | clear sky | 55.69 | 52.18 | 11.5 | N |
-| 11 | Lubbock, Texas | broken clouds | 30.25 | 21.99 | 9.22 | N |
-| 12 | Garland, Texas | clear sky | 41.09 | 34.84 | 10.36 | NW |
-| 13 | Irving, Texas | clear sky | 41.92 | 33.98 | 16.11 | NNW |
-| 14 | Cypress, Texas | clear sky | 46.22 | 40.46 | 12.66 | NNW |
-| 15 | Amarillo, Texas | clear sky | 23.05 | 18.5 | 3.44 | NW |
-| 16 | Grand Prairie, Texas | clear sky | 41.77 | 33.8 | 16.11 | NNW |
-| 17 | Brownsville, Texas | clear sky | 62.42 | 60.67 | 13.8 | NNE |
-| 18 | McKinney, Texas | clear sky | 39.56 | 32.05 | 12.66 | NW |
-| 19 | Frisco, Texas | clear sky | 39.63 | 34.14 | 8.01 | N |
-| 20 | Pasadena, Texas | clear sky | 49.1 | 41.68 | 24.16 | NNW |
+
+Collection errors: **20**
+
+- Houston: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=29.76328&lon=-95.36327&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- San Antonio: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=29.42412&lon=-98.49363&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Dallas: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.78306&lon=-96.80667&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Fort Worth: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.72541&lon=-97.32085&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Austin: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=30.26715&lon=-97.74306&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- El Paso: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=31.75872&lon=-106.48693&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Arlington: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.73569&lon=-97.10807&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Corpus Christi: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=27.80058&lon=-97.39638&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Plano: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.01984&lon=-96.69889&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Laredo: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=27.50641&lon=-99.50754&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Lubbock: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.57786&lon=-101.85517&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Garland: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.91262&lon=-96.63888&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Irving: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.81402&lon=-96.94889&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Cypress: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=29.96911&lon=-95.69717&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Amarillo: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=35.222&lon=-101.8313&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Grand Prairie: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.74596&lon=-96.99778&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Brownsville: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=25.90175&lon=-97.49748&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- McKinney: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.19762&lon=-96.61527&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Frisco: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.15067&lon=-96.82361&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Pasadena: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=29.69106&lon=-95.2091&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
 
 
 ## West Coast
 
-Last successful collection: **2026-12-24T01:29:40.443882+00:00** (UTC)
+Last successful collection: **2026-12-24T10:25:26.501380+00:00** (UTC)
 
-Population-ranked locations: **30**
+Population-ranked locations: **0**
 
 ![Current temperatures](https://raw.githubusercontent.com/jmcausey/weather_api/main/docs/charts/west_coast-temperature.png)
 
 | Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Los Angeles, California | few clouds | 55.47 | 52.5 | 5.75 | W |
-| 2 | San Diego, California | clear sky | 56.97 | 54.05 | 6.91 | WNW |
-| 3 | San Jose, California | scattered clouds | 49.03 | 47.32 | 4.61 | WNW |
-| 4 | San Francisco, California | broken clouds | 49.77 | 48.6 | 4 | S |
-| 5 | Seattle, Washington | light rain | 41.88 | 35.58 | 11.01 | ESE |
-| 6 | Portland, Oregon | light rain | 45.27 | 38.59 | 14.97 | ESE |
-| 7 | Fresno, California | clear sky | 47.91 | 47.91 | 0 | Calm |
-| 8 | Sacramento, California | clear sky | 47.43 | 45.45 | 4.61 | SE |
-| 9 | Long Beach, California | clear sky | 57.27 | 54.34 | 5.75 | WNW |
-| 10 | Oakland, California | broken clouds | 49.42 | 49.42 | 1.99 | NE |
-| 11 | Bakersfield, California | clear sky | 52.05 | 48.97 | 3.44 | NNW |
-| 12 | Anaheim, California | clear sky | 57.27 | 54.07 | 3 | N |
-| 13 | Riverside, California | clear sky | 53.83 | 50 | 9.22 | N |
-| 14 | Santa Ana, California | clear sky | 57.4 | 54.16 | 0 | Calm |
-| 15 | Stockton, California | clear sky | 47.71 | 45.79 | 4.61 | SE |
-| 16 | Anchorage, Alaska | snow | 27.86 | 15.44 | 17.27 | SSW |
-| 17 | Chula Vista, California | clear sky | 56.59 | 53.73 | 6.91 | WNW |
-| 18 | Irvine, California | clear sky | 57.09 | 54.14 | 1.01 | SE |
-| 19 | Tri-Cities, Washington | clear sky | 32.18 | 26.64 | 5.75 | WNW |
-| 20 | Fremont, California | clear sky | 48.97 | 48.02 | 3.58 | ENE |
-| 21 | Spokane, Washington | overcast clouds | 25.77 | 19.04 | 5.75 | NE |
-| 22 | Tacoma, Washington | light rain | 44.44 | 39.97 | 8.05 | S |
-| 23 | San Bernardino, California | clear sky | 51.3 | 47.62 | 5.01 | N |
-| 24 | Fontana, California | clear sky | 52.34 | 48.63 | 9.22 | N |
-| 25 | Modesto, California | clear sky | 46.47 | 46.47 | 0 | Calm |
-| 26 | Oxnard, California | clear sky | 56.23 | 53.15 | 6.91 | NE |
-| 27 | Moreno Valley, California | clear sky | 50.5 | 46.44 | 9.22 | N |
-| 28 | Huntington Beach, California | clear sky | 58.05 | 55 | 0 | Calm |
-| 29 | Glendale, California | clear sky | 54.59 | 51.53 | 4.61 | N |
-| 30 | Vancouver, Washington | light rain | 44.56 | 37.69 | 14.97 | ESE |
+
+Collection errors: **30**
+
+- Los Angeles: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=34.05223&lon=-118.24368&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- San Diego: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.71571&lon=-117.16472&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- San Jose: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=37.33939&lon=-121.89496&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- San Francisco: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=37.77493&lon=-122.41942&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Seattle: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=47.60621&lon=-122.33207&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Portland: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=45.52345&lon=-122.67621&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Fresno: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=36.74773&lon=-119.77237&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Sacramento: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=38.58157&lon=-121.4944&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Long Beach: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.76696&lon=-118.18923&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Oakland: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=37.80437&lon=-122.2708&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Bakersfield: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=35.37329&lon=-119.01871&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Anaheim: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.83529&lon=-117.9145&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Riverside: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.95335&lon=-117.39616&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Santa Ana: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.74557&lon=-117.86783&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Stockton: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=37.9577&lon=-121.29078&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Anchorage: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=61.21806&lon=-149.90028&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Chula Vista: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.64005&lon=-117.0842&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Irvine: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.66946&lon=-117.82311&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Tri-Cities: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=46.2454&lon=-119.19617&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Fremont: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=37.54827&lon=-121.98857&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Spokane: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=47.65966&lon=-117.42908&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Tacoma: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=47.25288&lon=-122.44429&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- San Bernardino: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=34.10834&lon=-117.28977&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Fontana: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=34.09223&lon=-117.43505&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Modesto: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=37.6391&lon=-120.99688&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Oxnard: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=34.1975&lon=-119.17705&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Moreno Valley: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.93752&lon=-117.23059&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Huntington Beach: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.6603&lon=-117.99923&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Glendale: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=34.14251&lon=-118.25508&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Vancouver: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=45.63873&lon=-122.66149&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
 
 
 ## East Coast & Gulf Coast
 
-Last successful collection: **2026-12-24T01:29:40.443882+00:00** (UTC)
+Last successful collection: **2026-12-24T10:25:26.501380+00:00** (UTC)
 
-Population-ranked locations: **40**
+Population-ranked locations: **24**
 
 ![Current temperatures](https://raw.githubusercontent.com/jmcausey/weather_api/main/docs/charts/east_gulf_coast-temperature.png)
 
 | Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
 |---:|---|---|---:|---:|---:|---|
-| 1 | New York City, New York | overcast clouds | 59.7 | 59.41 | 17.27 | SE |
-| 2 | Brooklyn, New York | overcast clouds | 59.11 | 58.86 | 21.85 | SE |
-| 3 | Queens, New York | overcast clouds | 58.89 | 58.62 | 21.85 | SE |
-| 4 | Houston, Texas | clear sky | 48.49 | 40.87 | 24.16 | NNW |
-| 5 | San Antonio, Texas | clear sky | 47.23 | 40.82 | 16.11 | N |
-| 6 | Manhattan, New York | overcast clouds | 59.77 | 59.45 | 17.27 | SE |
-| 7 | The Bronx, New York | overcast clouds | 60.01 | 59.7 | 17.27 | SE |
-| 8 | Dallas, Texas | clear sky | 42.06 | 35.2 | 12.66 | NNW |
-| 9 | Jacksonville, Florida | broken clouds | 74.08 | 75.33 | 9.22 | S |
-| 10 | Fort Worth, Texas | clear sky | 40.28 | 33.39 | 11.5 | NNW |
-| 11 | Austin, Texas | clear sky | 45.28 | 38.61 | 14.97 | NNW |
-| 12 | Charlotte, North Carolina | moderate rain | 65.93 | 66.74 | 10.36 | S |
-| 13 | El Paso, Texas | smoke | 38.55 | 31.03 | 11.99 | N |
-| 14 | Boston, Massachusetts | overcast clouds | 47.68 | 45.75 | 4.61 | N |
-| 15 | Baltimore, Maryland | moderate rain | 60.33 | 60.39 | 14.97 | SSE |
-| 16 | South Boston, Massachusetts | overcast clouds | 48.54 | 46.08 | 5.75 | SSE |
-| 17 | Atlanta, Georgia | moderate rain | 62.67 | 62.64 | 9.22 | SSE |
-| 18 | Miami, Florida | few clouds | 77.02 | 78.19 | 8.05 | SSE |
-| 19 | Raleigh, North Carolina | moderate rain | 66.25 | 67.1 | 13.8 | SSE |
-| 20 | Staten Island, New York | overcast clouds | 58.39 | 58.06 | 12.66 | SE |
-| 21 | Virginia Beach, Virginia | overcast clouds | 65.01 | 65.12 | 17.27 | SSE |
-| 22 | Tampa, Florida | clear sky | 75.15 | 76.5 | 10.36 | S |
-| 23 | Arlington, Texas | clear sky | 41.13 | 32.95 | 16.11 | NNW |
-| 24 | New Orleans, Louisiana | broken clouds | 62.08 | 61.27 | 12.66 | WNW |
-| 25 | West Raleigh, North Carolina | moderate rain | 66.07 | 66.9 | 13.8 | SSE |
-| 26 | Orlando, Florida | clear sky | 76.12 | 77.56 | 8.05 | S |
-| 27 | Corpus Christi, Texas | few clouds | 56.53 | 53.73 | 24.16 | NNE |
-| 28 | Greensboro, North Carolina | moderate rain | 63.37 | 63.59 | 8.05 | SSE |
-| 29 | Plano, Texas | clear sky | 40.32 | 36.14 | 5.99 | NNW |
-| 30 | Newark, New Jersey | overcast clouds | 59.67 | 59.38 | 14.97 | SSE |
-| 31 | Jersey City, New Jersey | overcast clouds | 59.7 | 59.41 | 17.27 | SE |
-| 32 | Buffalo, New York | light rain | 61.88 | 61.29 | 24.16 | SSE |
-| 33 | Durham, North Carolina | light rain | 65.8 | 66.54 | 13.8 | SSE |
-| 34 | St. Petersburg, Florida | clear sky | 74.41 | 75.83 | 16.11 | S |
-| 35 | Laredo, Texas | clear sky | 55.69 | 52.18 | 11.5 | N |
-| 36 | Lubbock, Texas | broken clouds | 30.25 | 21.99 | 9.22 | N |
-| 37 | Winston-Salem, North Carolina | light rain | 63.23 | 63.81 | 5.75 | SE |
-| 38 | Norfolk, Virginia | light rain | 66.36 | 66.42 | 17.27 | SSE |
-| 39 | Hialeah, Florida | clear sky | 77.36 | 78.69 | 8.05 | SSE |
-| 40 | Garland, Texas | clear sky | 41.09 | 34.84 | 10.36 | NW |
+| 1 | Manhattan, New York | moderate rain | 59.34 | 59.34 | 24.16 | SE |
+| 2 | Miami, Florida | scattered clouds | 76.23 | 77.5 | 9.22 | SSE |
+| 3 | Raleigh, North Carolina | moderate rain | 64.94 | 65.73 | 4 | WNW |
+| 4 | Staten Island, New York | heavy intensity rain | 59.34 | 59.45 | 18.41 | S |
+| 5 | Virginia Beach, Virginia | heavy intensity rain | 66.74 | 67.59 | 23.02 | SSE |
+| 6 | Tampa, Florida | very heavy rain | 74.84 | 76.44 | 10.36 | S |
+| 7 | Arlington, Texas | clear sky | 30.06 | 21.13 | 10.36 | NW |
+| 8 | New Orleans, Louisiana | broken clouds | 44.2 | 34.95 | 25.32 | NNW |
+| 9 | West Raleigh, North Carolina | light rain | 64.65 | 65.43 | 4 | WNW |
+| 10 | Orlando, Florida | overcast clouds | 75.29 | 76.8 | 12.66 | S |
+| 11 | Corpus Christi, Texas | overcast clouds | 46.15 | 39.72 | 14.97 | NNE |
+| 12 | Greensboro, North Carolina | moderate rain | 63.52 | 63.66 | 11.5 | S |
+| 13 | Plano, Texas | clear sky | 29.34 | 23.94 | 5.01 | ENE |
+| 14 | Newark, New Jersey | heavy intensity rain | 59.99 | 60.06 | 28.77 | SSE |
+| 15 | Jersey City, New Jersey | moderate rain | 59.43 | 59.49 | 24.16 | SE |
+| 16 | Buffalo, New York | scattered clouds | 63.73 | 63.48 | 18.41 | SSE |
+| 17 | Durham, North Carolina | overcast clouds | 64.49 | 65.19 | 10.4 | S |
+| 18 | St. Petersburg, Florida | overcast clouds | 73.35 | 74.84 | 16.11 | S |
+| 19 | Laredo, Texas | overcast clouds | 43.09 | 38.91 | 6.91 | NE |
+| 20 | Lubbock, Texas | overcast clouds | 25.05 | 18.18 | 5.75 | NE |
+| 21 | Winston-Salem, North Carolina | light rain | 63.59 | 64.17 | 9.22 | S |
+| 22 | Norfolk, Virginia | heavy intensity rain | 67.44 | 68.25 | 20.71 | S |
+| 23 | Hialeah, Florida | clear sky | 76.35 | 77.77 | 9.22 | SSE |
+| 24 | Garland, Texas | clear sky | 30.24 | 24.33 | 5.75 | NNW |
+
+Collection errors: **16**
+
+- New York City: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=40.71427&lon=-74.00597&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Brooklyn: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=40.6501&lon=-73.94958&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Queens: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=40.68149&lon=-73.83652&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Houston: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=29.76328&lon=-95.36327&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- San Antonio: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=29.42412&lon=-98.49363&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- The Bronx: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=40.84985&lon=-73.86641&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Dallas: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.78306&lon=-96.80667&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Jacksonville: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=30.33218&lon=-81.65565&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Fort Worth: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.72541&lon=-97.32085&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Austin: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=30.26715&lon=-97.74306&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Charlotte: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=35.22709&lon=-80.84313&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- El Paso: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=31.75872&lon=-106.48693&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Boston: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=42.35843&lon=-71.05977&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Baltimore: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/forecast?lat=39.29038&lon=-76.61219&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- South Boston: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=42.33343&lon=-71.04949&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Atlanta: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.749&lon=-84.38798&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
 
 
 ## Hawaiian Islands
 
-Last successful collection: **2026-12-24T01:29:40.443882+00:00** (UTC)
+Last successful collection: **2026-12-24T10:25:26.501380+00:00** (UTC)
 
-Population-ranked locations: **20**
+Population-ranked locations: **16**
 
 ![Current temperatures](https://raw.githubusercontent.com/jmcausey/weather_api/main/docs/charts/hawaii-temperature.png)
 
 | Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Honolulu, Hawaii | scattered clouds | 77.95 | 78.28 | 12.66 | ENE |
-| 2 | East Honolulu, Hawaii | overcast clouds | 73.87 | 74.39 | 12.66 | ENE |
-| 3 | Pearl City, Hawaii | scattered clouds | 77.61 | 77.99 | 12.66 | ENE |
-| 4 | Waiau-Pacific Palisades, Hawaii | scattered clouds | 77.02 | 77.34 | 12.66 | ENE |
-| 5 | Makakilo / Kapolei / Honokai Hale, Hawaii | broken clouds | 77.25 | 77.59 | 12.66 | ENE |
-| 6 | Kalihi-Palama, Hawaii | scattered clouds | 78.12 | 78.49 | 12.66 | ENE |
-| 7 | Hilo, Hawaii | few clouds | 75.67 | 76.64 | 9.22 | NNE |
-| 8 | Joint Base Pearl Harbor Hickam, Hawaii | scattered clouds | 78.08 | 78.46 | 12.66 | ENE |
-| 9 | Aliamanu / Salt Lakes / Foster Village, Hawaii | scattered clouds | 77.88 | 78.24 | 12.66 | ENE |
-| 10 | Kailua, Hawaii | overcast clouds | 74.39 | 74.82 | 12.66 | ENE |
-| 11 | Waipahu, Hawaii | broken clouds | 77.52 | 77.88 | 12.66 | ENE |
-| 12 | ʻEwa Gentry-West Loch, Hawaii | scattered clouds | 77.61 | 77.99 | 12.66 | ENE |
-| 13 | Kaneohe, Hawaii | overcast clouds | 76.08 | 76.3 | 12.66 | ENE |
-| 14 | Makiki / Lower Punchbowl / Tantalus, Hawaii | scattered clouds | 76.05 | 76.23 | 12.66 | ENE |
-| 15 | Hawai‘i Kai, Hawaii | overcast clouds | 73.22 | 73.67 | 12.66 | ENE |
-| 16 | Airport, Hawaii | scattered clouds | 78.1 | 78.42 | 12.66 | ENE |
-| 17 | McCully - Moiliili, Hawaii | scattered clouds | 75.81 | 76.1 | 12.66 | ENE |
-| 18 | Mililani Town, Hawaii | broken clouds | 75.24 | 75.47 | 12.66 | ENE |
-| 19 | Kahului, Hawaii | scattered clouds | 76.44 | 77.54 | 20.71 | NNE |
-| 20 | Liliha - Kapalama, Hawaii | scattered clouds | 75.97 | 76.14 | 12.66 | ENE |
+| 1 | Honolulu, Hawaii | few clouds | 72.46 | 72.79 | 14.97 | ENE |
+| 2 | East Honolulu, Hawaii | overcast clouds | 72.1 | 72.73 | 14.97 | ENE |
+| 3 | Pearl City, Hawaii | few clouds | 71.89 | 72.21 | 8.05 | NE |
+| 4 | Waiau-Pacific Palisades, Hawaii | few clouds | 71.47 | 71.71 | 8.05 | NE |
+| 5 | Hilo, Hawaii | broken clouds | 67.5 | 68.22 | 4.61 | SW |
+| 6 | Kailua, Hawaii | overcast clouds | 72.68 | 73.27 | 14.97 | ENE |
+| 7 | Waipahu, Hawaii | few clouds | 71.49 | 71.78 | 8.05 | NE |
+| 8 | ʻEwa Gentry-West Loch, Hawaii | few clouds | 71.4 | 71.67 | 8.05 | NE |
+| 9 | Kaneohe, Hawaii | overcast clouds | 72.25 | 72.64 | 14.97 | ENE |
+| 10 | Makiki / Lower Punchbowl / Tantalus, Hawaii | few clouds | 70.7 | 70.9 | 14.97 | ENE |
+| 11 | Hawai‘i Kai, Hawaii | overcast clouds | 71.47 | 72 | 14.97 | ENE |
+| 12 | Airport, Hawaii | few clouds | 72.72 | 72.99 | 8.05 | NE |
+| 13 | McCully - Moiliili, Hawaii | few clouds | 72.3 | 72.72 | 14.97 | ENE |
+| 14 | Mililani Town, Hawaii | broken clouds | 69.69 | 69.89 | 8.05 | NE |
+| 15 | Kahului, Hawaii | scattered clouds | 71.85 | 72.5 | 11.5 | NNE |
+| 16 | Liliha - Kapalama, Hawaii | few clouds | 70.65 | 70.84 | 14.97 | ENE |
+
+Collection errors: **4**
+
+- Makakilo / Kapolei / Honokai Hale: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=21.3374&lon=-158.09676&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Kalihi-Palama: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=21.32608&lon=-157.87594&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Joint Base Pearl Harbor Hickam: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=21.34906&lon=-157.94713&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Aliamanu / Salt Lakes / Foster Village: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=21.36022&lon=-157.91838&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
 
 
 ## Caribbean Islands
 
-Last successful collection: **2026-12-24T01:29:40.443882+00:00** (UTC)
+Last successful collection: **2026-12-24T10:25:26.501380+00:00** (UTC)
 
 Population-ranked locations: **30**
 
@@ -181,34 +193,34 @@ Population-ranked locations: **30**
 
 | Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Santo Domingo, Nacional | few clouds | 76.82 | 78.62 | 0 | Calm |
-| 2 | Havana, Havana | scattered clouds | 79.23 | 79.23 | 5.75 | SE |
-| 3 | Port-au-Prince, Ouest | few clouds | 80.47 | 83.59 | 16.11 | ESE |
-| 4 | Santiago de los Caballeros, Santiago Province | few clouds | 77.94 | 79.32 | 6.91 | ENE |
-| 5 | Kingston, Kingston | clear sky | 78.76 | 78.76 | 16.11 | ESE |
-| 6 | Santo Domingo Oeste, Santo Domingo Province | few clouds | 76.46 | 78.22 | 0 | Calm |
-| 7 | Santo Domingo Este, Santo Domingo Province | few clouds | 76.68 | 78.46 | 5.75 | ESE |
-| 8 | New Kingston, Saint Andrew Parish | clear sky | 78.49 | 79.66 | 16.11 | ESE |
-| 9 | Santiago de Cuba, Santiago de Cuba Province | few clouds | 79.09 | 79.09 | 4.61 | ENE |
-| 10 | Carrefour, Ouest | few clouds | 80.51 | 83.64 | 16.11 | ESE |
-| 11 | San Juan, San Juan | few clouds | 80.04 | 84.18 | 4.61 | E |
-| 12 | Delmas, Ouest | few clouds | 79.57 | 79.57 | 16.11 | ESE |
-| 13 | Pétionville, Ouest | few clouds | 76.69 | 77.31 | 16.11 | ESE |
-| 14 | Camagüey, Camagüey | clear sky | 75.54 | 77.5 | 4.61 | E |
-| 15 | Holguín, Holguín Province | clear sky | 74.7 | 75.76 | 5.75 | E |
-| 16 | Port-de-Paix, Nord-Ouest | clear sky | 79.57 | 79.57 | 3.04 | E |
-| 17 | Guantánamo, Guantánamo Province | clear sky | 79.47 | 79.47 | 0.81 | N |
-| 18 | Saint-Marc, Artibonite | clear sky | 82.67 | 87.98 | 2.13 | SW |
-| 19 | Cité Soleil, Ouest | few clouds | 80.92 | 84.33 | 16.11 | ESE |
-| 20 | Santa Clara, Villa Clara Province | clear sky | 73.13 | 74.84 | 4.61 | E |
-| 21 | Almendares, Havana | scattered clouds | 79.18 | 79.18 | 5.75 | SE |
-| 22 | Croix-des-Bouquets, Ouest | few clouds | 80.22 | 83.17 | 16.11 | ESE |
-| 23 | Nassau, New Providence | few clouds | 76.98 | 78.51 | 5.75 | ESE |
-| 24 | Diez de Octubre, Havana | scattered clouds | 78.87 | 78.87 | 5.75 | SE |
-| 25 | San Pedro de Macorís, San Pedro de Macorís | few clouds | 78.94 | 78.94 | 5.46 | E |
-| 26 | Arroyo Naranjo, Havana | scattered clouds | 78.55 | 80.29 | 5.75 | SE |
+| 1 | Santo Domingo, Nacional | clear sky | 74.62 | 76.01 | 3 | NNW |
+| 2 | Havana, Havana | scattered clouds | 77.43 | 79.29 | 4.61 | SSE |
+| 3 | Port-au-Prince, Ouest | clear sky | 82.38 | 87.17 | 10.04 | ESE |
+| 4 | Santiago de los Caballeros, Santiago Province | mist | 72.09 | 73.65 | 5.01 | ENE |
+| 5 | Kingston, Kingston | broken clouds | 75.97 | 77.27 | 2.19 | NE |
+| 6 | Santo Domingo Oeste, Santo Domingo Province | clear sky | 73.98 | 75.25 | 3 | NNW |
+| 7 | Santo Domingo Este, Santo Domingo Province | few clouds | 74.41 | 75.78 | 4.61 | NNE |
+| 8 | New Kingston, Saint Andrew Parish | broken clouds | 75.6 | 76.86 | 2.19 | NE |
+| 9 | Santiago de Cuba, Santiago de Cuba Province | few clouds | 73.69 | 74.66 | 2.3 | N |
+| 10 | Carrefour, Ouest | clear sky | 80.78 | 84.4 | 9.33 | ESE |
+| 11 | San Juan, San Juan | light rain | 75.99 | 77.47 | 1.01 | SE |
+| 12 | Delmas, Ouest | clear sky | 81.93 | 86.09 | 10.18 | ESE |
+| 13 | Pétionville, Ouest | clear sky | 83.52 | 88.03 | 7.83 | ESE |
+| 14 | Camagüey, Camagüey | clear sky | 70.14 | 71.56 | 5.75 | ESE |
+| 15 | Holguín, Holguín Province | fog | 71.1 | 72.32 | 4.61 | E |
+| 16 | Port-de-Paix, Nord-Ouest | broken clouds | 74.68 | 76.46 | 3.27 | ESE |
+| 17 | Guantánamo, Guantánamo Province | clear sky | 72.46 | 73.54 | 1.5 | NW |
+| 18 | Saint-Marc, Artibonite | scattered clouds | 78.44 | 79.99 | 1.61 | SE |
+| 19 | Cité Soleil, Ouest | clear sky | 79.83 | 79.83 | 11.63 | E |
+| 20 | Santa Clara, Villa Clara Province | clear sky | 71.33 | 72.86 | 5.75 | ESE |
+| 21 | Almendares, Havana | scattered clouds | 77.38 | 79.23 | 4.61 | SSE |
+| 22 | Croix-des-Bouquets, Ouest | clear sky | 78.24 | 79.2 | 10.51 | E |
+| 23 | Nassau, New Providence | scattered clouds | 76.98 | 78.8 | 6.91 | S |
+| 24 | Diez de Octubre, Havana | scattered clouds | 77.07 | 78.89 | 4.61 | SSE |
+| 25 | San Pedro de Macorís, San Pedro de Macorís | clear sky | 75.67 | 77.22 | 5.3 | NE |
+| 26 | Arroyo Naranjo, Havana | scattered clouds | 76.75 | 78.55 | 4.61 | SSE |
 | 27 | La Romana, La Romana | clear sky | 77.65 | 79.25 | 5.01 | E |
-| 28 | Mantilla, Havana | scattered clouds | 78.66 | 80.4 | 5.75 | SE |
-| 29 | Las Tunas, Las Tunas Province | few clouds | 76.87 | 78.67 | 6.6 | NE |
-| 30 | Bayamón, Bayamón | few clouds | 78.91 | 78.91 | 4.61 | E |
+| 28 | Mantilla, Havana | scattered clouds | 76.86 | 78.66 | 4.61 | SSE |
+| 29 | Las Tunas, Las Tunas Province | clear sky | 71.94 | 73.17 | 5.26 | E |
+| 30 | Bayamón, Bayamón | scattered clouds | 75.11 | 76.64 | 3.94 | ESE |
 

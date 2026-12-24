@@ -2,42 +2,45 @@
 
 ## West Coast
 
-Last successful collection: **2026-12-24T01:29:40.443882+00:00** (UTC)
+Last successful collection: **2026-12-24T10:25:26.501380+00:00** (UTC)
 
-Population-ranked locations: **30**
+Population-ranked locations: **0**
 
 ![Current temperatures](https://raw.githubusercontent.com/jmcausey/weather_api/main/docs/charts/west_coast-temperature.png)
 
 | Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Los Angeles, California | few clouds | 55.47 | 52.5 | 5.75 | W |
-| 2 | San Diego, California | clear sky | 56.97 | 54.05 | 6.91 | WNW |
-| 3 | San Jose, California | scattered clouds | 49.03 | 47.32 | 4.61 | WNW |
-| 4 | San Francisco, California | broken clouds | 49.77 | 48.6 | 4 | S |
-| 5 | Seattle, Washington | light rain | 41.88 | 35.58 | 11.01 | ESE |
-| 6 | Portland, Oregon | light rain | 45.27 | 38.59 | 14.97 | ESE |
-| 7 | Fresno, California | clear sky | 47.91 | 47.91 | 0 | Calm |
-| 8 | Sacramento, California | clear sky | 47.43 | 45.45 | 4.61 | SE |
-| 9 | Long Beach, California | clear sky | 57.27 | 54.34 | 5.75 | WNW |
-| 10 | Oakland, California | broken clouds | 49.42 | 49.42 | 1.99 | NE |
-| 11 | Bakersfield, California | clear sky | 52.05 | 48.97 | 3.44 | NNW |
-| 12 | Anaheim, California | clear sky | 57.27 | 54.07 | 3 | N |
-| 13 | Riverside, California | clear sky | 53.83 | 50 | 9.22 | N |
-| 14 | Santa Ana, California | clear sky | 57.4 | 54.16 | 0 | Calm |
-| 15 | Stockton, California | clear sky | 47.71 | 45.79 | 4.61 | SE |
-| 16 | Anchorage, Alaska | snow | 27.86 | 15.44 | 17.27 | SSW |
-| 17 | Chula Vista, California | clear sky | 56.59 | 53.73 | 6.91 | WNW |
-| 18 | Irvine, California | clear sky | 57.09 | 54.14 | 1.01 | SE |
-| 19 | Tri-Cities, Washington | clear sky | 32.18 | 26.64 | 5.75 | WNW |
-| 20 | Fremont, California | clear sky | 48.97 | 48.02 | 3.58 | ENE |
-| 21 | Spokane, Washington | overcast clouds | 25.77 | 19.04 | 5.75 | NE |
-| 22 | Tacoma, Washington | light rain | 44.44 | 39.97 | 8.05 | S |
-| 23 | San Bernardino, California | clear sky | 51.3 | 47.62 | 5.01 | N |
-| 24 | Fontana, California | clear sky | 52.34 | 48.63 | 9.22 | N |
-| 25 | Modesto, California | clear sky | 46.47 | 46.47 | 0 | Calm |
-| 26 | Oxnard, California | clear sky | 56.23 | 53.15 | 6.91 | NE |
-| 27 | Moreno Valley, California | clear sky | 50.5 | 46.44 | 9.22 | N |
-| 28 | Huntington Beach, California | clear sky | 58.05 | 55 | 0 | Calm |
-| 29 | Glendale, California | clear sky | 54.59 | 51.53 | 4.61 | N |
-| 30 | Vancouver, Washington | light rain | 44.56 | 37.69 | 14.97 | ESE |
+
+Collection errors: **30**
+
+- Los Angeles: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=34.05223&lon=-118.24368&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- San Diego: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.71571&lon=-117.16472&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- San Jose: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=37.33939&lon=-121.89496&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- San Francisco: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=37.77493&lon=-122.41942&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Seattle: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=47.60621&lon=-122.33207&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Portland: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=45.52345&lon=-122.67621&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Fresno: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=36.74773&lon=-119.77237&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Sacramento: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=38.58157&lon=-121.4944&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Long Beach: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.76696&lon=-118.18923&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Oakland: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=37.80437&lon=-122.2708&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Bakersfield: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=35.37329&lon=-119.01871&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Anaheim: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.83529&lon=-117.9145&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Riverside: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.95335&lon=-117.39616&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Santa Ana: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.74557&lon=-117.86783&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Stockton: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=37.9577&lon=-121.29078&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Anchorage: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=61.21806&lon=-149.90028&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Chula Vista: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.64005&lon=-117.0842&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Irvine: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.66946&lon=-117.82311&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Tri-Cities: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=46.2454&lon=-119.19617&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Fremont: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=37.54827&lon=-121.98857&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Spokane: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=47.65966&lon=-117.42908&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Tacoma: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=47.25288&lon=-122.44429&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- San Bernardino: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=34.10834&lon=-117.28977&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Fontana: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=34.09223&lon=-117.43505&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Modesto: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=37.6391&lon=-120.99688&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Oxnard: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=34.1975&lon=-119.17705&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Moreno Valley: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.93752&lon=-117.23059&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Huntington Beach: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.6603&lon=-117.99923&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Glendale: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=34.14251&lon=-118.25508&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Vancouver: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=45.63873&lon=-122.66149&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
 

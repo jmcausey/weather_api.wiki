@@ -2,52 +2,55 @@
 
 ## East Coast & Gulf Coast
 
-Last successful collection: **2026-12-24T01:29:40.443882+00:00** (UTC)
+Last successful collection: **2026-12-24T10:25:26.501380+00:00** (UTC)
 
-Population-ranked locations: **40**
+Population-ranked locations: **24**
 
 ![Current temperatures](https://raw.githubusercontent.com/jmcausey/weather_api/main/docs/charts/east_gulf_coast-temperature.png)
 
 | Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
 |---:|---|---|---:|---:|---:|---|
-| 1 | New York City, New York | overcast clouds | 59.7 | 59.41 | 17.27 | SE |
-| 2 | Brooklyn, New York | overcast clouds | 59.11 | 58.86 | 21.85 | SE |
-| 3 | Queens, New York | overcast clouds | 58.89 | 58.62 | 21.85 | SE |
-| 4 | Houston, Texas | clear sky | 48.49 | 40.87 | 24.16 | NNW |
-| 5 | San Antonio, Texas | clear sky | 47.23 | 40.82 | 16.11 | N |
-| 6 | Manhattan, New York | overcast clouds | 59.77 | 59.45 | 17.27 | SE |
-| 7 | The Bronx, New York | overcast clouds | 60.01 | 59.7 | 17.27 | SE |
-| 8 | Dallas, Texas | clear sky | 42.06 | 35.2 | 12.66 | NNW |
-| 9 | Jacksonville, Florida | broken clouds | 74.08 | 75.33 | 9.22 | S |
-| 10 | Fort Worth, Texas | clear sky | 40.28 | 33.39 | 11.5 | NNW |
-| 11 | Austin, Texas | clear sky | 45.28 | 38.61 | 14.97 | NNW |
-| 12 | Charlotte, North Carolina | moderate rain | 65.93 | 66.74 | 10.36 | S |
-| 13 | El Paso, Texas | smoke | 38.55 | 31.03 | 11.99 | N |
-| 14 | Boston, Massachusetts | overcast clouds | 47.68 | 45.75 | 4.61 | N |
-| 15 | Baltimore, Maryland | moderate rain | 60.33 | 60.39 | 14.97 | SSE |
-| 16 | South Boston, Massachusetts | overcast clouds | 48.54 | 46.08 | 5.75 | SSE |
-| 17 | Atlanta, Georgia | moderate rain | 62.67 | 62.64 | 9.22 | SSE |
-| 18 | Miami, Florida | few clouds | 77.02 | 78.19 | 8.05 | SSE |
-| 19 | Raleigh, North Carolina | moderate rain | 66.25 | 67.1 | 13.8 | SSE |
-| 20 | Staten Island, New York | overcast clouds | 58.39 | 58.06 | 12.66 | SE |
-| 21 | Virginia Beach, Virginia | overcast clouds | 65.01 | 65.12 | 17.27 | SSE |
-| 22 | Tampa, Florida | clear sky | 75.15 | 76.5 | 10.36 | S |
-| 23 | Arlington, Texas | clear sky | 41.13 | 32.95 | 16.11 | NNW |
-| 24 | New Orleans, Louisiana | broken clouds | 62.08 | 61.27 | 12.66 | WNW |
-| 25 | West Raleigh, North Carolina | moderate rain | 66.07 | 66.9 | 13.8 | SSE |
-| 26 | Orlando, Florida | clear sky | 76.12 | 77.56 | 8.05 | S |
-| 27 | Corpus Christi, Texas | few clouds | 56.53 | 53.73 | 24.16 | NNE |
-| 28 | Greensboro, North Carolina | moderate rain | 63.37 | 63.59 | 8.05 | SSE |
-| 29 | Plano, Texas | clear sky | 40.32 | 36.14 | 5.99 | NNW |
-| 30 | Newark, New Jersey | overcast clouds | 59.67 | 59.38 | 14.97 | SSE |
-| 31 | Jersey City, New Jersey | overcast clouds | 59.7 | 59.41 | 17.27 | SE |
-| 32 | Buffalo, New York | light rain | 61.88 | 61.29 | 24.16 | SSE |
-| 33 | Durham, North Carolina | light rain | 65.8 | 66.54 | 13.8 | SSE |
-| 34 | St. Petersburg, Florida | clear sky | 74.41 | 75.83 | 16.11 | S |
-| 35 | Laredo, Texas | clear sky | 55.69 | 52.18 | 11.5 | N |
-| 36 | Lubbock, Texas | broken clouds | 30.25 | 21.99 | 9.22 | N |
-| 37 | Winston-Salem, North Carolina | light rain | 63.23 | 63.81 | 5.75 | SE |
-| 38 | Norfolk, Virginia | light rain | 66.36 | 66.42 | 17.27 | SSE |
-| 39 | Hialeah, Florida | clear sky | 77.36 | 78.69 | 8.05 | SSE |
-| 40 | Garland, Texas | clear sky | 41.09 | 34.84 | 10.36 | NW |
+| 1 | Manhattan, New York | moderate rain | 59.34 | 59.34 | 24.16 | SE |
+| 2 | Miami, Florida | scattered clouds | 76.23 | 77.5 | 9.22 | SSE |
+| 3 | Raleigh, North Carolina | moderate rain | 64.94 | 65.73 | 4 | WNW |
+| 4 | Staten Island, New York | heavy intensity rain | 59.34 | 59.45 | 18.41 | S |
+| 5 | Virginia Beach, Virginia | heavy intensity rain | 66.74 | 67.59 | 23.02 | SSE |
+| 6 | Tampa, Florida | very heavy rain | 74.84 | 76.44 | 10.36 | S |
+| 7 | Arlington, Texas | clear sky | 30.06 | 21.13 | 10.36 | NW |
+| 8 | New Orleans, Louisiana | broken clouds | 44.2 | 34.95 | 25.32 | NNW |
+| 9 | West Raleigh, North Carolina | light rain | 64.65 | 65.43 | 4 | WNW |
+| 10 | Orlando, Florida | overcast clouds | 75.29 | 76.8 | 12.66 | S |
+| 11 | Corpus Christi, Texas | overcast clouds | 46.15 | 39.72 | 14.97 | NNE |
+| 12 | Greensboro, North Carolina | moderate rain | 63.52 | 63.66 | 11.5 | S |
+| 13 | Plano, Texas | clear sky | 29.34 | 23.94 | 5.01 | ENE |
+| 14 | Newark, New Jersey | heavy intensity rain | 59.99 | 60.06 | 28.77 | SSE |
+| 15 | Jersey City, New Jersey | moderate rain | 59.43 | 59.49 | 24.16 | SE |
+| 16 | Buffalo, New York | scattered clouds | 63.73 | 63.48 | 18.41 | SSE |
+| 17 | Durham, North Carolina | overcast clouds | 64.49 | 65.19 | 10.4 | S |
+| 18 | St. Petersburg, Florida | overcast clouds | 73.35 | 74.84 | 16.11 | S |
+| 19 | Laredo, Texas | overcast clouds | 43.09 | 38.91 | 6.91 | NE |
+| 20 | Lubbock, Texas | overcast clouds | 25.05 | 18.18 | 5.75 | NE |
+| 21 | Winston-Salem, North Carolina | light rain | 63.59 | 64.17 | 9.22 | S |
+| 22 | Norfolk, Virginia | heavy intensity rain | 67.44 | 68.25 | 20.71 | S |
+| 23 | Hialeah, Florida | clear sky | 76.35 | 77.77 | 9.22 | SSE |
+| 24 | Garland, Texas | clear sky | 30.24 | 24.33 | 5.75 | NNW |
+
+Collection errors: **16**
+
+- New York City: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=40.71427&lon=-74.00597&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Brooklyn: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=40.6501&lon=-73.94958&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Queens: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=40.68149&lon=-73.83652&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Houston: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=29.76328&lon=-95.36327&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- San Antonio: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=29.42412&lon=-98.49363&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- The Bronx: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=40.84985&lon=-73.86641&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Dallas: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.78306&lon=-96.80667&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Jacksonville: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=30.33218&lon=-81.65565&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Fort Worth: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.72541&lon=-97.32085&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Austin: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=30.26715&lon=-97.74306&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Charlotte: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=35.22709&lon=-80.84313&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- El Paso: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=31.75872&lon=-106.48693&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Boston: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=42.35843&lon=-71.05977&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Baltimore: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/forecast?lat=39.29038&lon=-76.61219&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- South Boston: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=42.33343&lon=-71.04949&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+- Atlanta: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.749&lon=-84.38798&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
 
