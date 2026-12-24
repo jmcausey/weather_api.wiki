@@ -2,35 +2,32 @@
 
 ## Texas Top Twenty
 
-Last successful collection: **2026-12-24T10:25:26.501380+00:00** (UTC)
+Last successful collection: **2026-12-24T18:45:22.634537+00:00** (UTC)
 
-Population-ranked locations: **0**
+Population-ranked locations: **20**
 
 ![Current temperatures](https://raw.githubusercontent.com/jmcausey/weather_api/main/docs/charts/texas-temperature.png)
 
 | Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
 |---:|---|---|---:|---:|---:|---|
-
-Collection errors: **20**
-
-- Houston: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=29.76328&lon=-95.36327&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
-- San Antonio: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=29.42412&lon=-98.49363&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
-- Dallas: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.78306&lon=-96.80667&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
-- Fort Worth: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.72541&lon=-97.32085&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
-- Austin: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=30.26715&lon=-97.74306&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
-- El Paso: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=31.75872&lon=-106.48693&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
-- Arlington: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.73569&lon=-97.10807&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
-- Corpus Christi: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=27.80058&lon=-97.39638&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
-- Plano: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.01984&lon=-96.69889&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
-- Laredo: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=27.50641&lon=-99.50754&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
-- Lubbock: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.57786&lon=-101.85517&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
-- Garland: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.91262&lon=-96.63888&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
-- Irving: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.81402&lon=-96.94889&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
-- Cypress: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=29.96911&lon=-95.69717&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
-- Amarillo: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=35.222&lon=-101.8313&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
-- Grand Prairie: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.74596&lon=-96.99778&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
-- Brownsville: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=25.90175&lon=-97.49748&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
-- McKinney: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.19762&lon=-96.61527&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
-- Frisco: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.15067&lon=-96.82361&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
-- Pasadena: 502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=29.69106&lon=-95.2091&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial
+| 1 | Houston, Texas | few clouds | 47.64 | 42.26 | 12.66 | N |
+| 2 | San Antonio, Texas | clear sky | 50.47 | 46.87 | 4.61 | S |
+| 3 | Dallas, Texas | broken clouds | 43.18 | 37.02 | 11.5 | WNW |
+| 4 | Fort Worth, Texas | overcast clouds | 42.67 | 37.29 | 9.22 | NW |
+| 5 | Austin, Texas | clear sky | 48.69 | 47.79 | 3.44 | N |
+| 6 | El Paso, Texas | clear sky | 37 | 30.42 | 8.99 | N |
+| 7 | Arlington, Texas | overcast clouds | 42.66 | 38.93 | 5.99 | NNW |
+| 8 | Corpus Christi, Texas | few clouds | 53.17 | 49.5 | 9.22 | N |
+| 9 | Plano, Texas | broken clouds | 41.36 | 35.76 | 8.99 | W |
+| 10 | Laredo, Texas | clear sky | 55.69 | 52.27 | 9.22 | WSW |
+| 11 | Lubbock, Texas | few clouds | 34.25 | 24.91 | 13.8 | W |
+| 12 | Garland, Texas | overcast clouds | 42.3 | 36.82 | 9.22 | W |
+| 13 | Irving, Texas | broken clouds | 42.98 | 36.77 | 11.5 | WNW |
+| 14 | Cypress, Texas | clear sky | 46.53 | 42.51 | 8.05 | N |
+| 15 | Amarillo, Texas | clear sky | 32.07 | 21.29 | 16.11 | W |
+| 16 | Grand Prairie, Texas | overcast clouds | 42.93 | 36.7 | 11.5 | WNW |
+| 17 | Brownsville, Texas | clear sky | 60.26 | 58.01 | 11.5 | N |
+| 18 | McKinney, Texas | overcast clouds | 41.4 | 34.61 | 11.99 | WSW |
+| 19 | Frisco, Texas | overcast clouds | 40.98 | 37.62 | 5.01 | N |
+| 20 | Pasadena, Texas | few clouds | 48.2 | 42.96 | 12.66 | N |
 
