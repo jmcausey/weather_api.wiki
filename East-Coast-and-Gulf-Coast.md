@@ -2,7 +2,7 @@
 
 ## East Coast & Gulf Coast
 
-Last successful collection: **2026-12-24T18:45:22.634537+00:00** (UTC)
+Last successful collection: **2026-12-25T01:21:43.115311+00:00** (UTC)
 
 Population-ranked locations: **40**
 
@@ -10,44 +10,44 @@ Population-ranked locations: **40**
 
 | Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
 |---:|---|---|---:|---:|---:|---|
-| 1 | New York City, New York | moderate rain | 61.41 | 61.81 | 17.27 | S |
-| 2 | Brooklyn, New York | mist | 61.63 | 62.04 | 24.16 | S |
-| 3 | Queens, New York | moderate rain | 61.03 | 61.45 | 24.16 | S |
-| 4 | Houston, Texas | few clouds | 47.64 | 42.26 | 12.66 | N |
-| 5 | San Antonio, Texas | clear sky | 50.47 | 46.87 | 4.61 | S |
-| 6 | Manhattan, New York | mist | 61.5 | 61.86 | 16.11 | S |
-| 7 | The Bronx, New York | light rain | 61.72 | 62.15 | 16.11 | S |
-| 8 | Dallas, Texas | broken clouds | 43.18 | 37.02 | 11.5 | WNW |
-| 9 | Jacksonville, Florida | moderate rain | 60.42 | 60.39 | 17.27 | N |
-| 10 | Fort Worth, Texas | overcast clouds | 42.67 | 37.29 | 9.22 | NW |
-| 11 | Austin, Texas | clear sky | 48.69 | 47.79 | 3.44 | N |
-| 12 | Charlotte, North Carolina | overcast clouds | 53.51 | 52.56 | 12.66 | SSW |
-| 13 | El Paso, Texas | clear sky | 37 | 30.42 | 8.99 | N |
-| 14 | Boston, Massachusetts | heavy intensity rain | 59.43 | 58.98 | 31.07 | SSE |
-| 15 | Baltimore, Maryland | mist | 64.02 | 64.69 | 8.05 | ESE |
-| 16 | South Boston, Massachusetts | heavy intensity rain | 59.22 | 58.84 | 31.07 | SSE |
-| 17 | Atlanta, Georgia | thunderstorm | 39.88 | 31.03 | 17.27 | WNW |
-| 18 | Miami, Florida | scattered clouds | 85.35 | 91.26 | 17.27 | S |
-| 19 | Raleigh, North Carolina | light rain | 62.31 | 62.62 | 1.01 | ESE |
-| 20 | Staten Island, New York | light rain | 63.55 | 64.13 | 9.22 | SSE |
-| 21 | Virginia Beach, Virginia | heavy intensity rain | 70.11 | 71.28 | 10.36 | SW |
-| 22 | Tampa, Florida | overcast clouds | 78.96 | 78.96 | 19.57 | SSW |
-| 23 | Arlington, Texas | overcast clouds | 42.66 | 38.93 | 5.99 | NNW |
-| 24 | New Orleans, Louisiana | few clouds | 46.65 | 40.08 | 16.11 | NW |
-| 25 | West Raleigh, North Carolina | overcast clouds | 62.04 | 62.31 | 1.01 | ESE |
-| 26 | Orlando, Florida | moderate rain | 77.36 | 78.46 | 20.71 | SSE |
-| 27 | Corpus Christi, Texas | few clouds | 53.17 | 49.5 | 9.22 | N |
-| 28 | Greensboro, North Carolina | light rain | 59.49 | 59.09 | 19.57 | SW |
-| 29 | Plano, Texas | broken clouds | 41.36 | 35.76 | 8.99 | W |
-| 30 | Newark, New Jersey | light rain | 63.43 | 63.93 | 13.8 | SSE |
-| 31 | Jersey City, New Jersey | moderate rain | 62.62 | 63.09 | 17 | S |
-| 32 | Buffalo, New York | overcast clouds | 38.46 | 27.5 | 24.16 | WSW |
-| 33 | Durham, North Carolina | moderate rain | 62.76 | 62.92 | 3 | WSW |
-| 34 | St. Petersburg, Florida | overcast clouds | 76.96 | 78.4 | 21.85 | S |
-| 35 | Laredo, Texas | clear sky | 55.69 | 52.27 | 9.22 | WSW |
-| 36 | Lubbock, Texas | few clouds | 34.25 | 24.91 | 13.8 | W |
-| 37 | Winston-Salem, North Carolina | light rain | 58.8 | 58.19 | 8.93 | W |
-| 38 | Norfolk, Virginia | heavy intensity rain | 68.29 | 69.1 | 19.57 | SSW |
-| 39 | Hialeah, Florida | scattered clouds | 85.62 | 93.34 | 17.27 | S |
-| 40 | Garland, Texas | overcast clouds | 42.3 | 36.82 | 9.22 | W |
+| 1 | New York City, New York | mist | 60.24 | 60.48 | 10.36 | SSE |
+| 2 | Brooklyn, New York | mist | 59.47 | 59.67 | 10.36 | SSE |
+| 3 | Queens, New York | moderate rain | 58.62 | 58.75 | 10.36 | SSE |
+| 4 | Houston, Texas | scattered clouds | 45.05 | 40.71 | 8.05 | NW |
+| 5 | San Antonio, Texas | clear sky | 45.84 | 44.55 | 3.44 | NNW |
+| 6 | Manhattan, New York | light rain | 60.22 | 60.46 | 10.36 | SSE |
+| 7 | The Bronx, New York | mist | 60.21 | 60.44 | 10.36 | SSE |
+| 8 | Dallas, Texas | clear sky | 40.64 | 36.52 | 5.99 | ENE |
+| 9 | Jacksonville, Florida | overcast clouds | 48.81 | 46.38 | 5.75 | W |
+| 10 | Fort Worth, Texas | clear sky | 37.58 | 32.27 | 6.91 | WSW |
+| 11 | Austin, Texas | clear sky | 43.29 | 39.56 | 6.17 | NW |
+| 12 | Charlotte, North Carolina | moderate rain | 44.2 | 39.69 | 8.05 | SW |
+| 13 | El Paso, Texas | few clouds | 37.9 | 33.44 | 5.75 | SW |
+| 14 | Boston, Massachusetts | light rain | 62.87 | 62.94 | 40.29 | S |
+| 15 | Baltimore, Maryland | heavy intensity rain | 51.76 | 51.01 | 13.69 | WNW |
+| 16 | South Boston, Massachusetts | moderate rain | 62.69 | 62.8 | 40.29 | S |
+| 17 | Atlanta, Georgia | clear sky | 34.59 | 28.67 | 6.91 | W |
+| 18 | Miami, Florida | broken clouds | 79.5 | 79.5 | 9.22 | S |
+| 19 | Raleigh, North Carolina | overcast clouds | 50.94 | 50.05 | 9.22 | SSW |
+| 20 | Staten Island, New York | moderate rain | 61.12 | 61.39 | 8.05 | SSE |
+| 21 | Virginia Beach, Virginia | moderate rain | 60.46 | 60.57 | 6.91 | SW |
+| 22 | Tampa, Florida | moderate rain | 51.33 | 50.58 | 12.66 | N |
+| 23 | Arlington, Texas | clear sky | 39.06 | 36.79 | 3.44 | WSW |
+| 24 | New Orleans, Louisiana | clear sky | 44.73 | 39.81 | 9.22 | WNW |
+| 25 | West Raleigh, North Carolina | overcast clouds | 50.72 | 49.82 | 9.22 | SSW |
+| 26 | Orlando, Florida | moderate rain | 51.3 | 50.4 | 20.71 | NW |
+| 27 | Corpus Christi, Texas | clear sky | 49.48 | 46.11 | 8.05 | SSE |
+| 28 | Greensboro, North Carolina | light rain | 48.56 | 46.09 | 5.75 | W |
+| 29 | Plano, Texas | clear sky | 39.18 | 34.16 | 7 | WSW |
+| 30 | Newark, New Jersey | light rain | 62.01 | 62.37 | 9.22 | SSE |
+| 31 | Jersey City, New Jersey | light rain | 60.93 | 61.23 | 10.36 | SSE |
+| 32 | Buffalo, New York | overcast clouds | 35.73 | 24.69 | 20.71 | WSW |
+| 33 | Durham, North Carolina | light rain | 50.59 | 49.82 | 9.22 | SSW |
+| 34 | St. Petersburg, Florida | mist | 52.74 | 52.09 | 13.8 | N |
+| 35 | Laredo, Texas | clear sky | 48.49 | 44.44 | 9.22 | N |
+| 36 | Lubbock, Texas | clear sky | 36.09 | 29.17 | 9.22 | SW |
+| 37 | Winston-Salem, North Carolina | light rain | 45.19 | 40.39 | 9.22 | WNW |
+| 38 | Norfolk, Virginia | light rain | 60.22 | 60.22 | 10.36 | SW |
+| 39 | Hialeah, Florida | few clouds | 79.72 | 79.72 | 9.22 | S |
+| 40 | Garland, Texas | clear sky | 39.56 | 35.4 | 5.75 | W |
 
