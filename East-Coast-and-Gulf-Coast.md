@@ -2,7 +2,7 @@
 
 ## East Coast & Gulf Coast
 
-Last successful collection: **2026-12-25T10:35:31.046084+00:00** (UTC)
+Last successful collection: **2026-12-25T18:44:30.148000+00:00** (UTC)
 
 Population-ranked locations: **40**
 
@@ -10,44 +10,44 @@ Population-ranked locations: **40**
 
 | Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
 |---:|---|---|---:|---:|---:|---|
-| 1 | New York City, New York | light rain | 43.65 | 35.11 | 20.71 | WNW |
-| 2 | Brooklyn, New York | overcast clouds | 43.92 | 35.46 | 20.71 | WNW |
-| 3 | Queens, New York | light rain | 44.02 | 35.6 | 20.71 | WNW |
-| 4 | Houston, Texas | clear sky | 36.72 | 32.95 | 4.61 | SSW |
-| 5 | San Antonio, Texas | clear sky | 30.9 | 27.48 | 3.44 | NW |
-| 6 | Manhattan, New York | overcast clouds | 43.56 | 34.99 | 20.71 | WNW |
-| 7 | The Bronx, New York | overcast clouds | 43.54 | 34.97 | 20.71 | WNW |
-| 8 | Dallas, Texas | clear sky | 35.33 | 29.57 | 6.91 | S |
-| 9 | Jacksonville, Florida | clear sky | 42.06 | 34.48 | 14.97 | NW |
-| 10 | Fort Worth, Texas | clear sky | 33.51 | 24.4 | 12.66 | SW |
-| 11 | Austin, Texas | clear sky | 35.83 | 32.61 | 3.89 | S |
-| 12 | Charlotte, North Carolina | clear sky | 31.96 | 26.38 | 5.75 | W |
-| 13 | El Paso, Texas | clear sky | 25.52 | 25.52 | 0 | Calm |
-| 14 | Boston, Massachusetts | moderate rain | 58.35 | 57.94 | 10.36 | SSW |
-| 15 | Baltimore, Maryland | overcast clouds | 36.32 | 26.42 | 17.27 | WNW |
-| 16 | South Boston, Massachusetts | moderate rain | 58.06 | 57.67 | 10.36 | SSW |
-| 17 | Atlanta, Georgia | clear sky | 28.42 | 20.44 | 8.05 | W |
-| 18 | Miami, Florida | moderate rain | 57.38 | 55.87 | 16.11 | NNW |
-| 19 | Raleigh, North Carolina | broken clouds | 38.52 | 32.76 | 8.05 | W |
-| 20 | Staten Island, New York | overcast clouds | 42.22 | 33.78 | 18.41 | NW |
-| 21 | Virginia Beach, Virginia | moderate rain | 46.83 | 40.44 | 15.57 | NW |
-| 22 | Tampa, Florida | clear sky | 49.01 | 43.68 | 13.8 | N |
-| 23 | Arlington, Texas | clear sky | 34.65 | 29.57 | 5.75 | S |
-| 24 | New Orleans, Louisiana | clear sky | 41.61 | 33.91 | 14.97 | NNW |
-| 25 | West Raleigh, North Carolina | broken clouds | 37.9 | 32 | 8.05 | W |
-| 26 | Orlando, Florida | scattered clouds | 46.56 | 39.96 | 16.11 | NNW |
-| 27 | Corpus Christi, Texas | smoke | 30.74 | 24.94 | 5.75 | S |
-| 28 | Greensboro, North Carolina | few clouds | 32.95 | 25.32 | 9.22 | W |
-| 29 | Plano, Texas | clear sky | 35.06 | 29.19 | 7 | WSW |
-| 30 | Newark, New Jersey | overcast clouds | 42.82 | 35.46 | 14.97 | NW |
-| 31 | Jersey City, New Jersey | overcast clouds | 42.94 | 34.18 | 20.71 | WNW |
-| 32 | Buffalo, New York | fog | 26.96 | 17.94 | 9.22 | W |
-| 33 | Durham, North Carolina | clear sky | 36.64 | 34.57 | 3 | W |
-| 34 | St. Petersburg, Florida | clear sky | 50.29 | 48.31 | 21.85 | N |
-| 35 | Laredo, Texas | clear sky | 34.09 | 34.09 | 0 | Calm |
-| 36 | Lubbock, Texas | clear sky | 30.65 | 22.48 | 9.22 | SW |
-| 37 | Winston-Salem, North Carolina | scattered clouds | 30.81 | 22.28 | 9.95 | WNW |
-| 38 | Norfolk, Virginia | moderate rain | 46.49 | 38.07 | 25.01 | WNW |
-| 39 | Hialeah, Florida | overcast clouds | 57.07 | 56.05 | 19.57 | NNW |
-| 40 | Garland, Texas | clear sky | 34.38 | 34.38 | 1.99 | N |
+| 1 | New York City, New York | broken clouds | 38.44 | 27.25 | 25.32 | WNW |
+| 2 | Brooklyn, New York | broken clouds | 38.59 | 27.43 | 25.32 | W |
+| 3 | Queens, New York | broken clouds | 38.46 | 27.27 | 25.32 | W |
+| 4 | Houston, Texas | clear sky | 58.98 | 56.46 | 12.66 | S |
+| 5 | San Antonio, Texas | clear sky | 59.07 | 55.62 | 11.5 | S |
+| 6 | Manhattan, New York | broken clouds | 37.98 | 26.62 | 25.32 | WNW |
+| 7 | The Bronx, New York | broken clouds | 38.25 | 26.98 | 25.32 | WNW |
+| 8 | Dallas, Texas | few clouds | 57.36 | 54.12 | 15.99 | ENE |
+| 9 | Jacksonville, Florida | clear sky | 45.59 | 38.71 | 16.11 | NW |
+| 10 | Fort Worth, Texas | clear sky | 57.36 | 53.98 | 17.27 | S |
+| 11 | Austin, Texas | clear sky | 58.93 | 55.98 | 17.27 | S |
+| 12 | Charlotte, North Carolina | few clouds | 42.6 | 35.89 | 12.66 | WNW |
+| 13 | El Paso, Texas | few clouds | 45.07 | 41.29 | 6.91 | N |
+| 14 | Boston, Massachusetts | few clouds | 40.42 | 34.61 | 8.99 | NE |
+| 15 | Baltimore, Maryland | broken clouds | 39.34 | 29.73 | 19.57 | W |
+| 16 | South Boston, Massachusetts | overcast clouds | 40.23 | 32.14 | 14.97 | WNW |
+| 17 | Atlanta, Georgia | clear sky | 43.12 | 35.22 | 17.27 | WNW |
+| 18 | Miami, Florida | broken clouds | 62.65 | 60.31 | 17.27 | N |
+| 19 | Raleigh, North Carolina | few clouds | 43.07 | 36.48 | 12.66 | W |
+| 20 | Staten Island, New York | scattered clouds | 38.1 | 27.54 | 21.85 | WNW |
+| 21 | Virginia Beach, Virginia | scattered clouds | 43.32 | 35.2 | 18.41 | W |
+| 22 | Tampa, Florida | clear sky | 46.49 | 41.16 | 11.5 | NNE |
+| 23 | Arlington, Texas | clear sky | 56.43 | 53.08 | 21.85 | S |
+| 24 | New Orleans, Louisiana | smoke | 51.42 | 47.91 | 3.44 | N |
+| 25 | West Raleigh, North Carolina | few clouds | 42.76 | 36.1 | 12.66 | W |
+| 26 | Orlando, Florida | clear sky | 47.41 | 42.31 | 11.5 | N |
+| 27 | Corpus Christi, Texas | clear sky | 63.27 | 60.89 | 11.5 | S |
+| 28 | Greensboro, North Carolina | few clouds | 40.59 | 32.59 | 14.97 | W |
+| 29 | Plano, Texas | clear sky | 55.81 | 52.5 | 18.01 | S |
+| 30 | Newark, New Jersey | broken clouds | 37.8 | 27.14 | 21.85 | W |
+| 31 | Jersey City, New Jersey | broken clouds | 38.14 | 26.83 | 25.32 | WNW |
+| 32 | Buffalo, New York | heavy snow | 27.5 | 14.9 | 25.32 | WSW |
+| 33 | Durham, North Carolina | few clouds | 42.24 | 35.44 | 12.66 | W |
+| 34 | St. Petersburg, Florida | clear sky | 47.84 | 42.51 | 12.66 | N |
+| 35 | Laredo, Texas | clear sky | 64.69 | 61.66 | 13.8 | ESE |
+| 36 | Lubbock, Texas | scattered clouds | 53.78 | 49.8 | 18.41 | SW |
+| 37 | Winston-Salem, North Carolina | clear sky | 40.69 | 33.1 | 13.8 | W |
+| 38 | Norfolk, Virginia | broken clouds | 42.6 | 34 | 19.57 | W |
+| 39 | Hialeah, Florida | clear sky | 62.37 | 59.95 | 20.71 | N |
+| 40 | Garland, Texas | clear sky | 56.44 | 53.2 | 16.11 | SSW |
 
