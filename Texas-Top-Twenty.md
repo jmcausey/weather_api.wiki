@@ -2,7 +2,7 @@
 
 ## Texas Top Twenty
 
-Last successful collection: **2026-12-25T18:44:30.148000+00:00** (UTC)
+Last successful collection: **2026-12-26T01:12:42.067964+00:00** (UTC)
 
 Population-ranked locations: **20**
 
@@ -10,24 +10,24 @@ Population-ranked locations: **20**
 
 | Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Houston, Texas | clear sky | 58.98 | 56.46 | 12.66 | S |
-| 2 | San Antonio, Texas | clear sky | 59.07 | 55.62 | 11.5 | S |
-| 3 | Dallas, Texas | few clouds | 57.36 | 54.12 | 15.99 | ENE |
-| 4 | Fort Worth, Texas | clear sky | 57.36 | 53.98 | 17.27 | S |
-| 5 | Austin, Texas | clear sky | 58.93 | 55.98 | 17.27 | S |
-| 6 | El Paso, Texas | few clouds | 45.07 | 41.29 | 6.91 | N |
-| 7 | Arlington, Texas | clear sky | 56.43 | 53.08 | 21.85 | S |
-| 8 | Corpus Christi, Texas | clear sky | 63.27 | 60.89 | 11.5 | S |
-| 9 | Plano, Texas | clear sky | 55.81 | 52.5 | 18.01 | S |
-| 10 | Laredo, Texas | clear sky | 64.69 | 61.66 | 13.8 | ESE |
-| 11 | Lubbock, Texas | scattered clouds | 53.78 | 49.8 | 18.41 | SW |
-| 12 | Garland, Texas | clear sky | 56.44 | 53.2 | 16.11 | SSW |
-| 13 | Irving, Texas | few clouds | 56.59 | 53.17 | 21.85 | S |
-| 14 | Cypress, Texas | clear sky | 57.94 | 55.13 | 11.01 | S |
-| 15 | Amarillo, Texas | broken clouds | 46.36 | 42.8 | 7 | SW |
-| 16 | Grand Prairie, Texas | clear sky | 56.79 | 53.44 | 21.85 | S |
-| 17 | Brownsville, Texas | clear sky | 65.7 | 63.52 | 14.97 | SSE |
-| 18 | McKinney, Texas | clear sky | 56.07 | 52.74 | 11.01 | NE |
-| 19 | Frisco, Texas | clear sky | 56.23 | 52.92 | 10 | NNE |
-| 20 | Pasadena, Texas | clear sky | 58.75 | 56.07 | 12.66 | S |
+| 1 | Houston, Texas | scattered clouds | 53.42 | 51.51 | 11.5 | SE |
+| 2 | San Antonio, Texas | clear sky | 53.4 | 50.13 | 8.05 | SE |
+| 3 | Dallas, Texas | broken clouds | 54.45 | 51.01 | 13.8 | S |
+| 4 | Fort Worth, Texas | clear sky | 54.81 | 51.35 | 21.85 | S |
+| 5 | Austin, Texas | clear sky | 53.76 | 50.86 | 8.05 | S |
+| 6 | El Paso, Texas | few clouds | 47.46 | 44.78 | 5.75 | SE |
+| 7 | Arlington, Texas | clear sky | 54.7 | 51.19 | 18.41 | S |
+| 8 | Corpus Christi, Texas | clear sky | 56.98 | 55.72 | 10.36 | SSE |
+| 9 | Plano, Texas | clear sky | 54.05 | 50.61 | 23 | S |
+| 10 | Laredo, Texas | clear sky | 57.49 | 54.34 | 8.05 | SE |
+| 11 | Lubbock, Texas | few clouds | 53.78 | 49.8 | 13.8 | SW |
+| 12 | Garland, Texas | clear sky | 53.92 | 50.47 | 16.11 | S |
+| 13 | Irving, Texas | broken clouds | 54.88 | 51.39 | 18.41 | S |
+| 14 | Cypress, Texas | moderate rain | 51.98 | 49.89 | 5.01 | SE |
+| 15 | Amarillo, Texas | clear sky | 41.49 | 36.99 | 6.91 | WSW |
+| 16 | Grand Prairie, Texas | clear sky | 54.84 | 51.3 | 18.41 | S |
+| 17 | Brownsville, Texas | clear sky | 59.83 | 58.66 | 8.05 | SE |
+| 18 | McKinney, Texas | clear sky | 53.8 | 50.38 | 14.97 | S |
+| 19 | Frisco, Texas | few clouds | 54.3 | 50.85 | 10 | NE |
+| 20 | Pasadena, Texas | clear sky | 51.75 | 49.77 | 11.5 | SE |
 

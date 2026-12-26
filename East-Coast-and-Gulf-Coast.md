@@ -2,7 +2,7 @@
 
 ## East Coast & Gulf Coast
 
-Last successful collection: **2026-12-25T18:44:30.148000+00:00** (UTC)
+Last successful collection: **2026-12-26T01:12:42.067964+00:00** (UTC)
 
 Population-ranked locations: **40**
 
@@ -10,44 +10,44 @@ Population-ranked locations: **40**
 
 | Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |
 |---:|---|---|---:|---:|---:|---|
-| 1 | New York City, New York | broken clouds | 38.44 | 27.25 | 25.32 | WNW |
-| 2 | Brooklyn, New York | broken clouds | 38.59 | 27.43 | 25.32 | W |
-| 3 | Queens, New York | broken clouds | 38.46 | 27.27 | 25.32 | W |
-| 4 | Houston, Texas | clear sky | 58.98 | 56.46 | 12.66 | S |
-| 5 | San Antonio, Texas | clear sky | 59.07 | 55.62 | 11.5 | S |
-| 6 | Manhattan, New York | broken clouds | 37.98 | 26.62 | 25.32 | WNW |
-| 7 | The Bronx, New York | broken clouds | 38.25 | 26.98 | 25.32 | WNW |
-| 8 | Dallas, Texas | few clouds | 57.36 | 54.12 | 15.99 | ENE |
-| 9 | Jacksonville, Florida | clear sky | 45.59 | 38.71 | 16.11 | NW |
-| 10 | Fort Worth, Texas | clear sky | 57.36 | 53.98 | 17.27 | S |
-| 11 | Austin, Texas | clear sky | 58.93 | 55.98 | 17.27 | S |
-| 12 | Charlotte, North Carolina | few clouds | 42.6 | 35.89 | 12.66 | WNW |
-| 13 | El Paso, Texas | few clouds | 45.07 | 41.29 | 6.91 | N |
-| 14 | Boston, Massachusetts | few clouds | 40.42 | 34.61 | 8.99 | NE |
-| 15 | Baltimore, Maryland | broken clouds | 39.34 | 29.73 | 19.57 | W |
-| 16 | South Boston, Massachusetts | overcast clouds | 40.23 | 32.14 | 14.97 | WNW |
-| 17 | Atlanta, Georgia | clear sky | 43.12 | 35.22 | 17.27 | WNW |
-| 18 | Miami, Florida | broken clouds | 62.65 | 60.31 | 17.27 | N |
-| 19 | Raleigh, North Carolina | few clouds | 43.07 | 36.48 | 12.66 | W |
-| 20 | Staten Island, New York | scattered clouds | 38.1 | 27.54 | 21.85 | WNW |
-| 21 | Virginia Beach, Virginia | scattered clouds | 43.32 | 35.2 | 18.41 | W |
-| 22 | Tampa, Florida | clear sky | 46.49 | 41.16 | 11.5 | NNE |
-| 23 | Arlington, Texas | clear sky | 56.43 | 53.08 | 21.85 | S |
-| 24 | New Orleans, Louisiana | smoke | 51.42 | 47.91 | 3.44 | N |
-| 25 | West Raleigh, North Carolina | few clouds | 42.76 | 36.1 | 12.66 | W |
-| 26 | Orlando, Florida | clear sky | 47.41 | 42.31 | 11.5 | N |
-| 27 | Corpus Christi, Texas | clear sky | 63.27 | 60.89 | 11.5 | S |
-| 28 | Greensboro, North Carolina | few clouds | 40.59 | 32.59 | 14.97 | W |
-| 29 | Plano, Texas | clear sky | 55.81 | 52.5 | 18.01 | S |
-| 30 | Newark, New Jersey | broken clouds | 37.8 | 27.14 | 21.85 | W |
-| 31 | Jersey City, New Jersey | broken clouds | 38.14 | 26.83 | 25.32 | WNW |
-| 32 | Buffalo, New York | heavy snow | 27.5 | 14.9 | 25.32 | WSW |
-| 33 | Durham, North Carolina | few clouds | 42.24 | 35.44 | 12.66 | W |
-| 34 | St. Petersburg, Florida | clear sky | 47.84 | 42.51 | 12.66 | N |
-| 35 | Laredo, Texas | clear sky | 64.69 | 61.66 | 13.8 | ESE |
-| 36 | Lubbock, Texas | scattered clouds | 53.78 | 49.8 | 18.41 | SW |
-| 37 | Winston-Salem, North Carolina | clear sky | 40.69 | 33.1 | 13.8 | W |
-| 38 | Norfolk, Virginia | broken clouds | 42.6 | 34 | 19.57 | W |
-| 39 | Hialeah, Florida | clear sky | 62.37 | 59.95 | 20.71 | N |
-| 40 | Garland, Texas | clear sky | 56.44 | 53.2 | 16.11 | SSW |
+| 1 | New York City, New York | few clouds | 36.77 | 26.67 | 18.41 | W |
+| 2 | Brooklyn, New York | few clouds | 36.9 | 26.53 | 19.57 | W |
+| 3 | Queens, New York | few clouds | 36.91 | 26.55 | 19.57 | W |
+| 4 | Houston, Texas | scattered clouds | 53.42 | 51.51 | 11.5 | SE |
+| 5 | San Antonio, Texas | clear sky | 53.4 | 50.13 | 8.05 | SE |
+| 6 | Manhattan, New York | few clouds | 36.54 | 26.37 | 18.41 | W |
+| 7 | The Bronx, New York | scattered clouds | 36.73 | 26.62 | 18.41 | W |
+| 8 | Dallas, Texas | broken clouds | 54.45 | 51.01 | 13.8 | S |
+| 9 | Jacksonville, Florida | clear sky | 39.72 | 36.46 | 4.61 | NW |
+| 10 | Fort Worth, Texas | clear sky | 54.81 | 51.35 | 21.85 | S |
+| 11 | Austin, Texas | clear sky | 53.76 | 50.86 | 8.05 | S |
+| 12 | Charlotte, North Carolina | clear sky | 34.7 | 34.7 | 1.01 | SSW |
+| 13 | El Paso, Texas | few clouds | 47.46 | 44.78 | 5.75 | SE |
+| 14 | Boston, Massachusetts | few clouds | 35.64 | 25.2 | 18.41 | W |
+| 15 | Baltimore, Maryland | clear sky | 35.04 | 30.99 | 4.61 | WSW |
+| 16 | South Boston, Massachusetts | few clouds | 35.44 | 24.93 | 18.41 | W |
+| 17 | Atlanta, Georgia | clear sky | 35.65 | 35.65 | 0 | Calm |
+| 18 | Miami, Florida | broken clouds | 54.19 | 52.47 | 8.9 | N |
+| 19 | Raleigh, North Carolina | clear sky | 34.56 | 29.46 | 5.75 | SW |
+| 20 | Staten Island, New York | clear sky | 35.67 | 26.71 | 13.8 | WNW |
+| 21 | Virginia Beach, Virginia | clear sky | 37.8 | 31.28 | 9.22 | WSW |
+| 22 | Tampa, Florida | extreme rain | 43.84 | 40.5 | 5.75 | NNW |
+| 23 | Arlington, Texas | clear sky | 54.7 | 51.19 | 18.41 | S |
+| 24 | New Orleans, Louisiana | clear sky | 43.92 | 40.57 | 5.75 | SSE |
+| 25 | West Raleigh, North Carolina | clear sky | 33.98 | 28.78 | 5.75 | SW |
+| 26 | Orlando, Florida | clear sky | 43.84 | 39.81 | 6.91 | N |
+| 27 | Corpus Christi, Texas | clear sky | 56.98 | 55.72 | 10.36 | SSE |
+| 28 | Greensboro, North Carolina | clear sky | 31.93 | 31.93 | 1.99 | SE |
+| 29 | Plano, Texas | clear sky | 54.05 | 50.61 | 23 | S |
+| 30 | Newark, New Jersey | few clouds | 36.03 | 27.18 | 13.8 | W |
+| 31 | Jersey City, New Jersey | few clouds | 36.39 | 26.17 | 18.41 | W |
+| 32 | Buffalo, New York | broken clouds | 33.75 | 21.15 | 27.63 | WSW |
+| 33 | Durham, North Carolina | clear sky | 33.39 | 28.08 | 5.75 | SW |
+| 34 | St. Petersburg, Florida | clear sky | 45.91 | 42.26 | 7 | NNE |
+| 35 | Laredo, Texas | clear sky | 57.49 | 54.34 | 8.05 | SE |
+| 36 | Lubbock, Texas | few clouds | 53.78 | 49.8 | 13.8 | SW |
+| 37 | Winston-Salem, North Carolina | clear sky | 31.21 | 24.4 | 7.2 | W |
+| 38 | Norfolk, Virginia | clear sky | 38.39 | 31.01 | 11.5 | WSW |
+| 39 | Hialeah, Florida | clear sky | 54.18 | 52.25 | 13.8 | N |
+| 40 | Garland, Texas | clear sky | 53.92 | 50.47 | 16.11 | S |
 
